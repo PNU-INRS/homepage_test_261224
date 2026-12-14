@@ -1,0 +1,40 @@
+---
+layout: default
+---
+{%- include vars.html -%}
+<header class="page-head">
+  <div class="container narrow">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | relative_url }}">{{ t.home }}</a><span aria-hidden="true">/</span><a href="{{ '/news.html' | relative_url }}">{% if L == 'en' %}News{% else %}연구실 소식{% endif %}</a></nav>
+    <p class="post-meta"><span>{% if page.date_label %}{{ page.date_label }}{% else %}{{ page.date | date: "%Y.%m.%d" }}{% endif %}</span><span class="news-cat">{{ t.cat[page.category] }}</span></p>
+    <h1 class="post-title">{{ page.title[L] }}</h1>
+  </div>
+</header>
+<div class="page-body">
+  <section class="section">
+    <div class="container narrow">
+      {%- if page.photos %}
+      <div class="post-photos count-{{ page.photos.size }}">
+        {%- for ph in page.photos %}
+        <figure>
+          <button type="button" class="gallery-item" data-lightbox="{{ ph.src | relative_url }}" data-group="post" data-caption="{{ ph.caption[L] | default: page.title[L] | escape }}">
+            <img src="{{ ph.src | relative_url }}" alt="{{ ph.caption[L] | default: page.title[L] | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+          </button>
+          {%- if ph.caption %}<figcaption>{{ ph.caption[L] }}</figcaption>{% endif %}
+        </figure>
+        {%- endfor %}
+      </div>
+      {%- endif %}
+      <div class="post-body prose-body">
+        {{ content }}
+      </div>
+      {%- if page.body_en %}
+      <div class="post-body prose-body post-en" lang="en">
+        <h2>English</h2>
+        {{ page.body_en | markdownify }}
+      </div>
+      {%- endif %}
+      {%- if page.link %}<p class="post-link"><a href="{{ page.link }}" target="_blank" rel="noopener">{% if L == 'en' %}Read more{% else %}관련 링크{% endif %} →</a></p>{% endif %}
+      <p class="post-back"><a href="{{ '/news.html' | relative_url }}">← {% if L == 'en' %}All news{% else %}연구실 소식 목록{% endif %}</a></p>
+    </div>
+  </section>
+</div>

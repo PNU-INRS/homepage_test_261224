@@ -27,4 +27,5 @@
 
 - { title: { ko: "수업", en: "Courses" }, url: "/courses.html" }
 
-- { title: { ko: "학생 모집", en: "Join Us" }, url: "/join.html", highlight: true }
+# only_if: recruiting → _config.yml 의 recruiting 이 true 일 때만 메뉴에 보임
+- { title: { ko: "학생 모집", en: "Join Us" }, url: "/join.html", highlight: true, only_if: recruiting }

@@ -2,8 +2,9 @@
 layout: page
 ref: join
 title: "학생 모집"
-lead: "학부연구생과 석사·박사과정 학생을 모집합니다."
+lead: ""
 ---
+{%- if site.recruiting %}
 <section class="section">
   <div class="container narrow prose">
     <p class="intro-statement">
@@ -43,3 +44,13 @@ lead: "학부연구생과 석사·박사과정 학생을 모집합니다."
     </div>
   </div>
 </section>
+{%- else %}
+<section class="section">
+  <div class="container narrow">
+    <div class="note-block">
+      <h2>현재 모집 중이 아닙니다</h2>
+      <p>지금은 학생 모집을 진행하지 않습니다. 연구실에 관한 문의는 <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>로 보내 주세요.</p>
+    </div>
+  </div>
+</section>
+{%- endif %}

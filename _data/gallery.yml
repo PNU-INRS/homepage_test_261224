@@ -31,12 +31,7 @@
   category: seminar
   photos:
     - src: "/assets/images/life/2026-03-seminar/group-1.jpg"
-    - src: "/assets/images/life/2026-03-seminar/speaker-1.jpg"
-    - src: "/assets/images/life/2026-03-seminar/speaker-2.jpg"
     - src: "/assets/images/life/2026-03-seminar/slides.jpg"
-    - src: "/assets/images/life/2026-03-seminar/group-4.jpg"
-    - src: "/assets/images/life/2026-03-seminar/lunch-1.jpg"
-    - src: "/assets/images/life/2026-03-seminar/lunch-2.jpg"
 
 - title: { ko: "학술대회 발표 및 수상", en: "Conferences & Awards" }
   category: conference
@@ -60,9 +55,6 @@
       caption: { ko: "동백섬", en: "Dongbaek Island" }
     - src: "/assets/images/life/social/x-the-sky.jpg"
       caption: { ko: "부산 엑스더스카이", en: "BUSAN X the SKY" }
-    - src: "/assets/images/life/social/view.jpg"
-    - src: "/assets/images/life/social/thumbs-up.jpg"
-    - src: "/assets/images/life/social/shabu.jpg"
 
 - title: { ko: "연구 공간", en: "Our Spaces" }
   category: space

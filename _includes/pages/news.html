@@ -1,19 +1,20 @@
 {%- include vars.html -%}
+{%- assign news_items = site.news | sort: "date" | reverse -%}
 <section class="section">
   <div class="container narrow">
     <ul class="news-feed">
-      {%- for n in site.data.news %}
-      <li class="news-entry{% if n.image %} has-image{% endif %}">
+      {%- for n in news_items %}
+      {%- assign thumb = n.photos | first %}
+      <li class="news-entry{% if thumb %} has-image{% endif %}">
         <div class="news-meta">
-          <span class="news-date">{{ n.date }}</span>
+          <span class="news-date">{% if n.date_label %}{{ n.date_label }}{% else %}{{ n.date | date: "%Y.%m.%d" }}{% endif %}</span>
           <span class="news-cat">{{ t.cat[n.category] }}</span>
         </div>
         <div class="news-body">
-          <h2 class="news-title">{% if n.link %}<a href="{{ n.link }}" target="_blank" rel="noopener">{{ n.title[L] }}</a>{% else %}{{ n.title[L] }}{% endif %}</h2>
-          {%- if n.body %}<p>{{ n.body[L] }}</p>{% endif %}
+          <h2 class="news-title">{% include news-item-link.html %}</h2>
         </div>
-        {%- if n.image %}
-        <button class="news-thumb" type="button" data-lightbox="{{ n.image | relative_url }}" data-caption="{{ n.title[L] | escape }}"><img src="{{ n.image | relative_url }}" alt="" loading="lazy"></button>
+        {%- if thumb %}
+        <a class="news-thumb" href="{{ n.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ thumb.src | relative_url }}" alt="" loading="lazy"></a>
         {%- endif %}
       </li>
       {%- endfor %}

@@ -1,0 +1,9 @@
+{%- comment -%} 소식 하나의 제목 링크. 변수 n 이 소식 문서입니다. {%- endcomment -%}
+{%- assign n_body = n.content | strip_html | strip -%}
+{%- if n.photos or n_body != "" -%}
+<a href="{{ n.url | relative_url }}">{{ n.title[L] }}</a>
+{%- elsif n.link -%}
+<a href="{{ n.link }}" target="_blank" rel="noopener">{{ n.title[L] }}</a>
+{%- else -%}
+{{ n.title[L] }}
+{%- endif -%}

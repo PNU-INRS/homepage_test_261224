@@ -1,25 +1,41 @@
 # ==========================================================
 #  연구 장비 (Equipment)
+# ----------------------------------------------------------
+#  machines 가 있는 장비는 왼쪽 목록을 누르면 오른쪽에 사양이 뜹니다.
+#  images 가 있는 장비는 사진이 함께 나옵니다.
 # ==========================================================
 
-- title: { ko: "고성능 GPU 워크스테이션", en: "High-Performance GPU Workstations" }
+- title: { ko: "GPU 워크스테이션", en: "GPU Workstations" }
   desc:
-    ko: "딥러닝 모델 학습과 대규모 영상 데이터 분석을 위해 여러 대의 GPU 워크스테이션을 운용하고 있습니다."
-    en: "We operate several GPU workstations for deep learning model training and large-scale image data analysis."
-  specs:
-    - "Dual NVIDIA RTX A6000 48GB"
-    - "NVIDIA RTX 6000 Ada 48GB"
-    - "NVIDIA RTX PRO 5000 Blackwell 48GB"
-  images:
-    - "/assets/images/equipment/workstation-6000ada.jpg"
-    - "/assets/images/equipment/workstation-inside.jpg"
-    - "/assets/images/equipment/workstation-running.jpg"
+    ko: "딥러닝 모델 학습과 대규모 영상 데이터 분석을 위해 GPU 워크스테이션 3대를 운용하고 있습니다. 왼쪽 목록을 누르면 사양을 볼 수 있습니다."
+    en: "We operate three GPU workstations for deep learning model training and large-scale image data analysis. Select one to see its specifications."
+  machines:
+    - name: "NVIDIA RTX 6000 Ada 48GB"
+      location: { ko: "기계관 119호", en: "Room 119, Mechanical Engineering Bldg." }
+      specs:
+        - { label: "CPU", value: "AMD Ryzen Threadripper PRO 7975WX (32 cores)" }
+        - { label: "RAM", value: "512 GB" }
+        - { label: "GPU", value: "NVIDIA RTX 6000 Ada Generation 48 GB" }
+        - { label: "Storage", value: "4 TB SSD" }
+    - name: "NVIDIA RTX PRO 5000 Blackwell"
+      location: { ko: "기계관 119호", en: "Room 119, Mechanical Engineering Bldg." }
+      specs:
+        - { label: "CPU", value: "AMD Ryzen Threadripper 7960X (24 cores)" }
+        - { label: "RAM", value: "128 GB" }
+        - { label: "GPU", value: "NVIDIA RTX PRO 5000 Blackwell" }
+        - { label: "Storage", value: "2 TB SSD" }
+    - name: "Dual NVIDIA RTX A5000 24GB"
+      location: { ko: "제3공학관 3109호", en: "Room 3109, Engineering Bldg. 3" }
+      specs:
+        - { label: "CPU", value: "AMD Ryzen Threadripper PRO 5955WX" }
+        - { label: "RAM", value: "128 GB" }
+        - { label: "GPU", value: "NVIDIA RTX A5000 24 GB × 2" }
 
 - title: { ko: "X선 회절 간섭계 (talint edu)", en: "X-ray Grating Interferometer (talint edu)" }
   desc:
     ko: "talint edu는 X선 회절 간섭계를 활용하여 물질의 미세 구조를 비파괴적으로 분석하는 장비입니다. 흡수·위상·암시야 영상을 동시에 획득하여 재료 과학 및 영상 연구에 활용합니다."
     en: "talint edu is an X-ray grating interferometer for non-destructive analysis of material microstructures, acquiring absorption, phase and dark-field images simultaneously for materials and imaging research."
-  location: { ko: "제3공학관 3109호", en: "Room 3109, Engineering Building 3" }
+  location: { ko: "제3공학관 3109호", en: "Room 3109, Engineering Bldg. 3" }
   images:
     - "/assets/images/equipment/talint-3109.jpg"
     - "/assets/images/equipment/talint-edu-1.jpg"

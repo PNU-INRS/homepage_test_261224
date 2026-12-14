@@ -30,7 +30,8 @@ GitHub Pages에서 **Jekyll**로 자동 빌드됩니다. 따로 프로그램을 
 | 하고 싶은 일 | 고칠 파일 |
 |---|---|
 | 논문 추가 | `_data/publications.yml` 맨 위에 추가 (번호·연도 묶음 자동) |
-| 소식 추가 | `_data/news.yml` 맨 위에 추가 (메인에는 최신 4개 표시) |
+| 소식 추가 | `_news` 폴더에 새 파일 추가 (아래 예시, 메인에는 최신 4개 표시) |
+| 학생 모집 켜기/끄기 | `_config.yml` 의 `recruiting: true` / `false` |
 | 구성원 추가·졸업 처리 | `_data/members.yml` → 졸업하면 `_data/alumni.yml`로 이동 |
 | 사진첩 앨범 추가 | 사진을 `assets/images/life/새폴더/`에 올리고 `_data/gallery.yml` 맨 위에 앨범 추가 |
 | 메인 슬라이드 사진 변경 | `_data/home.yml` |
@@ -40,7 +41,8 @@ GitHub Pages에서 **Jekyll**로 자동 빌드됩니다. 따로 프로그램을 
 | 메뉴 구성 변경 | `_data/navigation.yml` |
 | 연구실 주소·연락처 | `_config.yml` |
 | 소개·모집 페이지 문구 | `intro.html`, `join.html` (영문은 `en/` 폴더 안 같은 이름) |
-| 색상 | `assets/css/main.css` 맨 위 `:root` 부분 |
+| 색상 | `assets/css/main.css` 맨 위 `:root` 부분 (다크 모드 색은 파일 아래쪽 "다크 모드" 부분) |
+| 장비 사양 | `_data/equipment.yml` (워크스테이션은 `machines` 목록) |
 | 로고 | 로고 파일을 `assets/images/`에 올리고 `_config.yml`의 `logo` 경로 변경 |
 
 ### 예시: 논문 추가
@@ -57,13 +59,30 @@ GitHub Pages에서 **Jekyll**로 자동 빌드됩니다. 따로 프로그램을 
 
 ### 예시: 소식 추가
 
-```yaml
-- date: "2027.03.02"
-  category: award          # paper / conference / award / seminar / lab
-  title:
-    ko: "OOO 학생 우수 포스터상 수상"
-    en: "OOO received the Best Poster Award"
+`_news` 폴더에서 Add file → Create new file 을 누르고, 파일 이름을 `2027-03-02-award.md` 처럼 **날짜-영문이름.md** 로 짓습니다.
+기존 파일(`2026-07-22-kaeri-hanaro.md`)을 열어 복사해서 고치면 가장 쉽습니다.
+
+```markdown
+---
+title:
+  ko: "OOO 학생 우수 포스터상 수상"
+  en: "OOO received the Best Poster Award"
+date: 2027-03-02
+category: award            # paper / conference / award / seminar / event / lab
+photos:                    # 사진이 없으면 photos 부분을 통째로 지우세요
+  - src: "/assets/images/news/2027-03-02-award/photo1.jpg"
+    caption: { ko: "시상식", en: "Award ceremony" }
+link: "https://..."        # 선택: 외부 링크
+body_en: |                 # 선택: 영어 설명
+  English description here.
+---
+여기에 한국어 본문을 씁니다. 빈 줄로 문단을 나누고, `- ` 로 목록을 만들 수 있습니다.
 ```
+
+- 사진이나 본문이 있으면 목록에서 제목을 눌렀을 때 **게시물 페이지**로 이동합니다.
+- 사진도 본문도 없고 `link`만 있으면 제목이 그 링크(예: 논문 DOI)로 바로 연결됩니다.
+- 날짜를 월까지만 보여 주고 싶으면 `date_label: "2027.03"` 을 추가하세요.
+- 사진은 `assets/images/news/날짜-이름/` 폴더를 만들어 올리면 됩니다.
 
 ---
 
@@ -83,13 +102,14 @@ GitHub Pages에서 **Jekyll**로 자동 빌드됩니다. 따로 프로그램을 
 ```
 _config.yml          사이트 기본 설정 (주소, 연구실 정보)
 _data/               ★ 내용 데이터 (대부분 여기만 고치면 됨)
+_news/               ★ 연구실 소식 게시물 (파일 하나 = 소식 하나)
 _includes/           헤더, 푸터, 페이지 템플릿 (평소엔 건드릴 필요 없음)
   pages/             각 페이지 화면 구성
 _layouts/            페이지 공통 틀
 assets/
   css/main.css       디자인
   js/main.js         메뉴, 슬라이드, 논문 검색, 사진 확대 보기
-  images/            모든 이미지 (alumni, equipment, life, people, research)
+  images/            모든 이미지 (alumni, equipment, life, news, people, research)
 *.html               한국어 페이지
 en/*.html            영어 페이지
 ```

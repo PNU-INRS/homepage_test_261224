@@ -2,22 +2,45 @@
 <section class="section">
   <div class="container">
     {%- for e in site.data.equipment %}
-    <article class="equip">
+    {%- assign eq_index = forloop.index %}
+    <article class="equip{% if e.machines %} equip-machines{% endif %}">
       <div class="equip-text">
         <h2>{{ e.title[L] }}</h2>
         <p>{{ e.desc[L] }}</p>
-        {%- if e.specs %}
-        <ul class="spec-list">{% for s in e.specs %}<li>{{ s }}</li>{% endfor %}</ul>
-        {%- endif %}
         {%- if e.location %}<p class="equip-loc">{{ e.location[L] }}</p>{% endif %}
       </div>
+      {%- if e.machines %}
+      <div class="spec-tabs" data-tabs>
+        <div class="spec-tablist" role="tablist" aria-label="{{ e.title[L] }}">
+          {%- for m in e.machines %}
+          <button type="button" role="tab" id="eq{{ eq_index }}-tab{{ forloop.index }}" aria-controls="eq{{ eq_index }}-panel{{ forloop.index }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"{% unless forloop.first %} tabindex="-1"{% endunless %}>
+            <span class="tab-name">{{ m.name }}</span>
+            <span class="tab-loc">{{ m.location[L] }}</span>
+          </button>
+          {%- endfor %}
+        </div>
+        {%- for m in e.machines %}
+        <div class="spec-panel" role="tabpanel" id="eq{{ eq_index }}-panel{{ forloop.index }}" aria-labelledby="eq{{ eq_index }}-tab{{ forloop.index }}"{% unless forloop.first %} hidden{% endunless %}>
+          <h3>{{ m.name }}</h3>
+          <dl class="spec-table">
+            {%- for s in m.specs %}
+            <dt>{{ s.label }}</dt><dd>{{ s.value }}</dd>
+            {%- endfor %}
+            <dt>{% if L == 'en' %}Location{% else %}설치 위치{% endif %}</dt><dd>{{ m.location[L] }}</dd>
+          </dl>
+        </div>
+        {%- endfor %}
+      </div>
+      {%- endif %}
+      {%- if e.images %}
       <div class="equip-gallery">
         {%- for img in e.images %}
-        <button type="button" class="gallery-item{% if forloop.first %} is-main{% endif %}" data-lightbox="{{ img | relative_url }}" data-group="equip-{{ forloop.parentloop.index }}" data-caption="{{ e.title[L] }}">
+        <button type="button" class="gallery-item{% if forloop.first %} is-main{% endif %}" data-lightbox="{{ img | relative_url }}" data-group="equip-{{ eq_index }}" data-caption="{{ e.title[L] }}">
           <img src="{{ img | relative_url }}" alt="{{ e.title[L] }}" loading="lazy">
         </button>
         {%- endfor %}
       </div>
+      {%- endif %}
     </article>
     {%- endfor %}
   </div>

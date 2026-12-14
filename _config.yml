@@ -12,6 +12,11 @@
 url: "https://pnu-inrs.github.io"
 baseurl: "/homepage_test_261224"
 
+# --- 학생 모집 ---------------------------------------------
+# 모집할 때 true 로 바꾸면 메뉴·메인·푸터에 "학생 모집"이 나타납니다.
+# false 면 모든 링크가 숨겨지고, 모집 페이지는 "현재 모집하지 않음" 안내만 보여 줍니다.
+recruiting: false
+
 # --- 연구실 정보 -------------------------------------------
 title: "IRSL | Intelligent Radiation Science Laboratory"
 short_name: "IRSL"
@@ -43,8 +48,14 @@ exclude:
   - tools/
   - Gemfile
   - Gemfile.lock
+collections:
+  news:
+    output: true
+    permalink: /news/:name.html
 defaults:
   - scope: { path: "" }
     values: { layout: default, lang: ko }
+  - scope: { path: "", type: news }
+    values: { layout: news-post, lang: ko }
   - scope: { path: "en" }
     values: { lang: en }

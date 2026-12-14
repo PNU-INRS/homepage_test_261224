@@ -2,8 +2,9 @@
 layout: page
 ref: join
 title: "Join Us"
-lead: "We are looking for undergraduate researchers and M.S./Ph.D. students."
+lead: ""
 ---
+{%- if site.recruiting %}
 <section class="section">
   <div class="container narrow prose">
     <p class="intro-statement">
@@ -43,3 +44,13 @@ lead: "We are looking for undergraduate researchers and M.S./Ph.D. students."
     </div>
   </div>
 </section>
+{%- else %}
+<section class="section">
+  <div class="container narrow">
+    <div class="note-block">
+      <h2>Not recruiting at the moment</h2>
+      <p>We are not currently recruiting new students. For other inquiries, please contact <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
+    </div>
+  </div>
+</section>
+{%- endif %}

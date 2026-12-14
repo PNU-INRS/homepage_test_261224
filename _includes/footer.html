@@ -19,7 +19,9 @@
       <ul class="footer-list">
         <li><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></li>
         <li><a href="{{ site.data.professor.scholar }}" target="_blank" rel="noopener">{{ t.scholar }}</a></li>
+        {%- if site.recruiting %}
         <li><a href="{{ lp | append: '/join.html' | relative_url }}">{{ t.join_cta_button }}</a></li>
+        {%- endif %}
       </ul>
     </div>
   </div>

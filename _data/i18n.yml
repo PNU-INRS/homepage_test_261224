@@ -52,6 +52,7 @@ ko:
     conference: "학회"
     award: "수상"
     seminar: "세미나"
+    event: "행사"
     lab: "연구실"
   gallery_cat:
     all: "전체"
@@ -113,6 +114,7 @@ en:
     conference: "Conference"
     award: "Award"
     seminar: "Seminar"
+    event: "Event"
     lab: "Lab"
   gallery_cat:
     all: "All"

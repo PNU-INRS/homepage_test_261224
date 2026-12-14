@@ -18,7 +18,11 @@
         <li><a href="{{ lp | append: '/research_list.html' | relative_url }}">{{ t.research_areas }}</a></li>
         <li><a href="{{ lp | append: '/publications.html' | relative_url }}">{% if L == 'en' %}Publications{% else %}논문{% endif %} ({{ pubs.size }})</a></li>
         <li><a href="{{ lp | append: '/members.html' | relative_url }}">{% if L == 'en' %}Members{% else %}구성원{% endif %}</a></li>
+        {%- if site.recruiting %}
         <li><a href="{{ lp | append: '/join.html' | relative_url }}">{% if L == 'en' %}Join us{% else %}학생 모집{% endif %}</a></li>
+        {%- else %}
+        <li><a href="{{ lp | append: '/news.html' | relative_url }}">{% if L == 'en' %}News{% else %}연구실 소식{% endif %}</a></li>
+        {%- endif %}
       </ul>
     </div>
     <div class="hero-media" data-slideshow>
@@ -59,12 +63,13 @@
         <h2>{{ t.latest_news }}</h2>
         <a class="link-more" href="{{ lp | append: '/news.html' | relative_url }}">{{ t.all_news }} →</a>
       </div>
+      {%- assign news_items = site.news | sort: "date" | reverse %}
       <ul class="news-list">
-        {%- for n in site.data.news limit: 4 %}
+        {%- for n in news_items limit: 4 %}
         <li class="news-item">
-          <span class="news-date">{{ n.date }}</span>
+          <span class="news-date">{% if n.date_label %}{{ n.date_label }}{% else %}{{ n.date | date: "%Y.%m.%d" }}{% endif %}</span>
           <span class="news-cat">{{ t.cat[n.category] }}</span>
-          <p class="news-title">{% if n.link %}<a href="{{ n.link }}" target="_blank" rel="noopener">{{ n.title[L] }}</a>{% else %}{{ n.title[L] }}{% endif %}</p>
+          <p class="news-title">{% include news-item-link.html %}</p>
         </li>
         {%- endfor %}
       </ul>
@@ -86,6 +91,7 @@
   </div>
 </section>
 
+{%- if site.recruiting %}
 <section class="section">
   <div class="container">
     <div class="note-block">
@@ -94,3 +100,4 @@
     </div>
   </div>
 </section>
+{%- endif %}

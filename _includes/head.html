@@ -1,7 +1,14 @@
 {%- include vars.html -%}
 <meta charset="utf-8">
+<script>
+  /* 저장된 화면 모드(밝게/어둡게)를 페이지가 그려지기 전에 적용 */
+  try { var th = localStorage.getItem('theme'); if (th === 'dark' || th === 'light') document.documentElement.setAttribute('data-theme', th); } catch (e) {}
+</script>
+<meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{%- if page.title -%}
+{%- if page.collection == 'news' -%}
+{%- capture page_title -%}{{ page.title[L] }} | {{ site.short_name }} · {{ site.lab_name[L] }}{%- endcapture -%}
+{%- elsif page.title -%}
 {%- capture page_title -%}{{ page.title }} | {{ site.short_name }} · {{ site.lab_name[L] }}{%- endcapture -%}
 {%- else -%}
 {%- capture page_title -%}{{ site.short_name }} · {{ site.lab_name[L] }} | {{ site.university[L] }}{%- endcapture -%}
@@ -16,7 +23,7 @@
 <meta property="og:locale" content="{% if L == 'en' %}en_US{% else %}ko_KR{% endif %}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
-{%- if L == 'en' -%}{%- assign alt_url = page.url | remove_first: '/en' -%}{%- else -%}{%- assign alt_url = page.url | prepend: '/en' -%}{%- endif %}
+{%- if page.collection == 'news' -%}{%- assign alt_url = '/en/news.html' -%}{%- elsif L == 'en' -%}{%- assign alt_url = page.url | remove_first: '/en' -%}{%- else -%}{%- assign alt_url = page.url | prepend: '/en' -%}{%- endif %}
 <link rel="alternate" hreflang="{% if L == 'en' %}ko{% else %}en{% endif %}" href="{{ alt_url | absolute_url }}">
 <link rel="icon" href="{{ '/assets/images/favicon.png' | relative_url }}" type="image/png">
 <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
