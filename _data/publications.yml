@@ -33,12 +33,6 @@
   year: 2025
   url: "https://www.nature.com/articles/s41598-025-99235-x"
 
-- authors: "Ohsung Oh, Seung Wook Lee"
-  title: "A flexible deep learning based interior tomography with detector offset"
-  venue: "Scientific Reports, 2025"
-  year: 2025
-  status: submitted
-
 - authors: "Junyoung Son, Seung Wook Lee"
   title: "Wavelength-resolved neutron imaging technique for metal material analysis"
   venue: "Vol. 74, No. 3, pp. 278-285, New Physics: Sae Mulli 2024"
@@ -133,223 +127,268 @@
   title: "Observation of the Talbot Effect at Beamline 6C Bio Medical Imaging of the Pohang Light Source-II"
   venue: "Journal of the Korean Physical Society, vol. 74, no. 10, pp. 935-940, (2019)"
   year: 2019
+  url: "https://doi.org/10.3938/jkps.74.935"
 
 - authors: "Youngju Kim, Jongyul Kim, Daniel S. Hussey, Oh Yeoul Kwon, Seung Wook Lee"
   title: "Visualization of Magnetic Domains in Electrical Steel using High-resolution Dark-field imaging"
   venue: "Korean Journal of Metals and Materials, 57(6), pp. 352-359 (2019)"
   year: 2019
+  url: "https://doi.org/10.3365/KJMM.2019.57.6.352"
 
 - authors: "Tae-Eun Song, Seho Lee, Hee Han, Soonyoung Jung, Soo-Hyun Kim, Min Jun Kim, Seung Wook Lee, Chi Won Ahn"
   title: "Evaluation of grating realized via pulse current electroplating combined with atomic layer deposition as an x-ray grating interferometer"
   venue: "Journal of Vacuum Science & Technology A 37, 030903 (2019)"
   year: 2019
+  url: "https://doi.org/10.1116/1.5080954"
 
 - authors: "Daeseung Kim, Youngju Kim, Seho Lee, Seung Wook Lee"
   title: "A Simulation study on the transfer characteristics of the Talbot pattern through scintillation screens in the grating interferometer"
-  venue: "Journal of Radiological Science and Technology, 42(1), pp. 65-75 (2019)"
+  venue: "Journal of Radiological Science and Technology, 42(1), pp. 67-75 (2019)"
   year: 2019
+  url: "https://doi.org/10.17946/JRST.2019.42.1.67"
 
 - authors: "Seho Lee, Ohsung Oh, Youngju Kim, Insoo Kim, Jinkyu Kim, Seung Wook Lee"
-  title: "The system design and characteristics of the 54.3 keV Talbot-Lau grating interferometry for industrial applications"
+  title: "System Design and Evaluation of a Compact and High Energy X-ray Talbot-Lau Grating Interferometer for Industrial Applications"
   venue: "Journal of the Korean Physical Society, vol. 73, no. 12, pp. 1827-1833 (2018)"
   year: 2018
+  url: "https://doi.org/10.3938/jkps.73.1827"
 
 - authors: "Ohsung Oh, Seung Wook Lee, Ge Wang"
   title: "K-edge-based interior tomography"
-  venue: "Physics in Medicine & Biology, 165017 (2018)"
+  venue: "Physics in Medicine & Biology, 63, 165017 (2018)"
   year: 2018
+  url: "https://doi.org/10.1088/1361-6560/aad707"
 
 - authors: "Youngju Kim, Jongyul Kim, Daeseung Kim, Daniel S. Hussey, Seung Wook Lee"
   title: "Feasibility evaluation of a neutron grating interferometer with an analyzer grating based on a structured scintillator"
   venue: "Review of Scientific Instruments 89, 033701 (2018)"
   year: 2018
+  url: "https://doi.org/10.1063/1.5009702"
 
 - authors: "Sunyoung Lee, Ohsung Oh, Seho Lee, Seung Wook Lee"
   title: "A preliminary study on measuring void fraction in a fuel rod assembly by using a X-ray imaging system"
   venue: "Journal of the Korean Society of Radiology, vol. 11, No. 7, pp. 571-578 (2017)"
   year: 2017
+  url: "https://koreascience.kr/article/JAKO201708160570364.page"
 
 - authors: "Seung Wook Lee, Youngju Kim, Seho Lee, Ohsung Oh, Yan Xi, Qingsong Yang, Wenxiang Cong, Ge Wang"
-  title: "High resolution X-ray phase contrast imaging with a grating interferometer"
+  title: "High-resolution X-ray phase-contrast imaging with a grating interferometer"
   venue: "Journal of the Korean Physical Society, vol. 71, pp. 538-542, (2017)"
   year: 2017
+  url: "https://doi.org/10.3938/jkps.71.538"
 
 - authors: "Sungman Lee, Myungkook Moon, Jongyul Kim, Sang Jin Cho, Ji Hyung Lee, Chang Hee Lee, Seung Wook Lee, Takashi Ino"
-  title: "In-situ compact He-3 neutron spin polarizer based on a magneto-static cavity with built-in NMR coils"
+  title: "In-situ compact ³He neutron spin polarizer based on a magneto-static cavity with built-in NMR coils"
   venue: "Journal of Physics: Conference Series 711, 012014 (2016)"
   year: 2016
+  url: "https://doi.org/10.1088/1742-6596/711/1/012014"
 
 - authors: "Seong Yong Hwang, Youngju Kim, Seung Wook Lee"
   title: "Evaluation of Residual Radioactivity and Dose Rate of a Target Assembly in an IBA Cyclotron"
   venue: "Journal of Radiological Science and Technology, 39(4), 643-649 (2016)"
   year: 2016
+  url: "https://doi.org/10.17946/jrst.2016.39.4.22"
 
 - authors: "Jeongho Kim, Seung Wook Lee, Suhyun Lee, Jongyul Kim, Myung-kook Moon"
   title: "Design and Characterization of a Thermal Neutron Source Based on a 13 MeV Proton Cyclotron"
   venue: "New Physics: Sae Mulli, vol. 66, No. 2 pp. 162-168 (2016)"
   year: 2016
+  url: "https://doi.org/10.3938/npsm.66.162"
 
 - authors: "Chang Seouk Shin, Byoung-Seob Lee, Seyong Choi, Jang-Hee Yoon, Hyun Gyu Kim, Jung-Woo Ok, Jin Yong Park, Seong Jun Kim, Jungbae Bahng, Jonggi Hong, Seung Wook Lee, and Mi-Sook Won"
-  title: "Nitrogen ion implantation into various materials using 28GHz electron cyclotron resonance ion source"
+  title: "Nitrogen ion implantation into various materials using 28 GHz electron cyclotron resonance ion source"
   venue: "Review of Scientific Instruments, 87, 02A713 (2016)"
   year: 2016
+  url: "https://doi.org/10.1063/1.4932126"
 
 - authors: "Hanseong Jeong, Youngju Kim, Ohsung Oh, Seho Lee, Hosang Jeon, Seung Wook Lee"
   title: "Analysis on the Positional Accuracy of the Non-orthogonal Two-pair kV Imaging Systems for Real-time Tumor Tracking Using XCAT"
   venue: "Progress in Medical Physics, vol. 26, No. 3, pp. 143-152 (2015)"
   year: 2015
+  url: "https://doi.org/10.14316/pmp.2015.26.3.143"
 
 - authors: "Youngju Kim, Ohsung Oh, Jongyul Kim, Seung Wook Lee"
   title: "Study on Talbot Pattern for Grating Interferometer"
   venue: "Journal of Radiological Science and Technology, 38(1), 39-49(2015)"
   year: 2015
+  url: "https://doi.org/10.17946/jrst.2015.38.1.06"
 
 - authors: "Ohsung Oh, Seung Wook Lee"
   title: "Comparison Study on Projection and Backprojection Methods for CT Simulation"
-  venue: "Journal of Radiological Science and Technology, 37(4), 323-329(2015)"
-  year: 2015
+  venue: "Journal of Radiological Science and Technology, 37(4), 323-329 (2014)"
+  year: 2014
+  url: "https://koreascience.kr/article/JAKO201402852975150.page"
 
 - authors: "Junesic Park, Se Hwan Park, Hee-Sung Shin, Ho-Dong Kim, Jungho Kim, Seung Wook Lee, Seung Kyu Lee, Yong Kyun Kim"
   title: "Effect of metal electrode on characteristics of gamma-irradiated silicon carbide detector"
   venue: "Journal of Nuclear Science and Technology, vol. 51, no. 4, pp. 482-486, (2014)"
   year: 2014
+  url: "https://doi.org/10.1080/00223131.2014.875956"
 
 - authors: "Takashi Ino, Guinyun Kim, Manwoo Lee, Sungman Lee, Jongyul Kim, Seung Wook Lee, Vadim R. Skoy"
   title: "Measurement of polarization of 3He with mobile polarized 3He neutron spin filter"
   venue: "Nuclear Instruments and Methods in Physics Research B, vol. 323, pp. 87-90, (2014)"
   year: 2014
+  url: "https://doi.org/10.1016/j.nimb.2014.01.018"
 
 - authors: "Jongyul Kim, Seung Wook Lee, Gyuseong Cho"
   title: "Visibility evaluation of a neutron grating interferometer operated with a polychromatic thermal neutron beam"
   venue: "Nuclear Instruments and Methods in Physics Research A, vol. 746, pp. 26-32, (2014)"
   year: 2014
+  url: "https://doi.org/10.1016/j.nima.2014.01.051"
 
 - authors: "Seung Wook Lee, Yu Zhou, Tie Zhou, Ming Jiang, Jongyul Kim, Chiwon Ahn, Alfred K. Louis"
-  title: "Visibility studies in grating-based neutron phase contrast and dark-field imaging by partial coherence theory"
+  title: "Visibility studies of grating-based neutron phase contrast and dark-field imaging by using partial coherence theory"
   venue: "Journal of the Korean Physical Society, vol. 63, No. 11, pp. 2093-2097 (2013)"
   year: 2013
+  url: "https://doi.org/10.3938/jkps.63.2093"
 
 - authors: "Jongyul Kim, Kye Hong Lee, Chang Hwy Lim, Taejoo Kim, Chiwon Ahn, Gyuseong Cho, and Seung Wook Lee"
   title: "Fabrication and characterization of the source grating for visibility improvement of neutron phase imaging with gratings"
   venue: "Review of Scientific Instruments Vol. 84, 063705 (2013)"
   year: 2013
+  url: "https://doi.org/10.1063/1.4810014"
 
 - authors: "Sungman Lee, Jongyul Kim, Myungkook Moon, Kye Hong Lee, Seung Wook Lee, Takashi Ino, Vadim R. Skoy, Manwoo Lee, Guinyun Kim"
-  title: "A compact Spin-exchange Optical Pumping System for He3 Polarization Based on a Solenoid Coil, a VBG Laser Diode, and a Cosine Theta RF Coil"
+  title: "A compact spin-exchange optical pumping system for 3He polarization based on a solenoid coil, a VBG laser diode, and a cosine theta RF coil"
   venue: "Journal of the Korean Physical Society, Vol. 62, No. 3, pp. 419-423, February 2013"
   year: 2013
+  url: "https://doi.org/10.3938/jkps.62.419"
 
 - authors: "Yoshié OTAKE, Margie OLBINADO, Yoshichika SEKI, Katsuya HIROTA, Yutaka YAMAGATA, Jungmyoung JU, Tomohiro ADACHI, Shinya MORITA, Yoshihisa IWASHITA, Masahiro HINO, Masahiro ICHIKAWA, Masaaki KITAGUCHI, Toshio TAKAHASHI, Hideki YOSHIZAWA, Seung Wook LEE, Wataru YASHIRO, Atsushi MOMOSE"
   title: "Research toward the development of compact neutron interference imaging instrument with gratings"
   venue: "Journal of Physics: Conference Series 340 (2012) 012035"
   year: 2012
+  url: "https://doi.org/10.1088/1742-6596/340/1/012035"
 
 - authors: "Han Soo Kim, Jang Ho HA, Se Hwan PARK, Seung Wook LEE, Myungkook Moon, Gwang-min SUN, Cheol Ho LEE"
-  title: "Characteristics of Fabricated Neutron Detectors Based on SiC Semiconductor"
+  title: "Characteristics of Fabricated Neutron Detectors Based on a SiC Semiconductor"
   venue: "Journal of Nuclear Science and Technology, Vol. 48, No. 10, pp. 1343-1347, 2011"
   year: 2011
+  url: "https://doi.org/10.1080/18811248.2011.9711825"
 
 - authors: "Seung Wook Lee, Young Kwon Jun, Oh Yeoul Kwon"
   title: "A Neutron Dark-field imaging experiment with a neutron grating interferometer at a thermal neutron beam line at HANARO"
   venue: "Journal of the Korean Physical Society, vol. 58, no. 4, 730-734, 2011"
   year: 2011
+  url: "https://doi.org/10.3938/jkps.58.730"
 
 - authors: "Seung Wook Lee, Ki Yeon Kim, Oh Yeoul Kwon, Nikolay Kardjilov, Martin Dawson, Andre Hilger, Ingo Manke"
   title: "Observation of Magnetic Domains in Insulation-Coated Electrical Steels by Neutron Dark-Field Imaging"
   venue: "Applied Physics Express, No. 3, 106602 (2010)"
   year: 2010
+  url: "https://doi.org/10.1143/apex.3.106602"
 
 - authors: "Bo Kyung Cha, Jong Yul Kim, Tae Joo Kim, Yi Kyung Kim, Cheul Muu Sim, Seung Wook Lee, Gyuseong Cho"
   title: "Investigation of the Performance of Scintillator-based CMOS flat panel detectors for X-ray and thermal neutron imaging"
-  venue: "IEEE Transactions on Nuclear Science, vol. 57, No. 3, June 2010"
+  venue: "IEEE Transactions on Nuclear Science, vol. 57, No. 3, pp. 1409-1413, June 2010"
   year: 2010
+  url: "https://doi.org/10.1109/tns.2009.2039229"
 
 - authors: "TaeJoo Kim, JongRok Kim, CheulMuu Sim, SeungWook Lee, Massoud Kaviany, SangYoung Son, MooHwan Kim"
   title: "Experimental approaches for distribution and behavior of water in PEMFC under flow direction and differential pressure using neutron imaging technique"
   venue: "Nuclear Instruments and Methods in Physics Research A 600 (2009) 325-327"
   year: 2009
+  url: "https://doi.org/10.1016/j.nima.2008.11.083"
 
 - authors: "Seung Wook Lee, Daniel Hussey, David Jacobson, Muhammad Arif, Cheul Muu Sim"
-  title: "Development of the neutron phase imaging system using gratings at a monochromatic cold neutron beamline"
+  title: "Development of the grating phase neutron interferometer at a monochromatic beam line"
   venue: "Nuclear Instruments and Methods in Physics Research A 605 (2009) 16-20"
   year: 2009
+  url: "https://doi.org/10.1016/j.nima.2009.01.225"
 
 - authors: "Taejoo Kim, Yongmi Jung, Moohwan Kim, Cheulmuu Sim, Seungwook Lee and Jinsoo Jeon"
   title: "Visualization of the internal water distribution at PEMFC using neutron imaging technology: Feasibility test at HANARO"
   venue: "Nuclear Engineering and Technology, Vol. 38, No. 4, pp. 449-454, 2006"
   year: 2006
+  url: "https://koreascience.kr/article/JAKO200633242397790.page"
 
 - authors: "Ge Wang, Shiying Zhao, Hengyong Yu, CA Miller, PJ Abbas, BJ Gantz, SW Lee, JT Rubinstein"
-  title: "Design, analysis and simulation for the first clinical Micro-CT scanner"
+  title: "Design, analysis and simulation for development of the first clinical micro-CT scanner"
   venue: "Academic Radiology, 12(4):511-525, Apr. 2005"
   year: 2005
+  url: "https://doi.org/10.1016/j.acra.2004.01.024"
 
 - authors: "Nikolay Kardjilov, Seung Wook Lee, Eberhard Lehman, In Cheol Lim, E. Steichele, Cheul Muu Sim, Peter Vontobel"
   title: "Improving the image contrast and resolution in the phase-contrast neutron radiography"
   venue: "Nuclear Instruments and Methods in Physics Research A 542, pp. 100-105, 2005"
   year: 2005
+  url: "https://doi.org/10.1016/j.nima.2005.01.294"
 
 - authors: "Zhu J, Lee SW, Ye Y, Zhao S, Wang G"
   title: "X-ray transform and 3D Radon transform for ellipsoids and tetrahedra"
   venue: "Journal of X-Ray Sci. and Tech. 12:215-229, 2004"
   year: 2004
+  url: "https://doi.org/10.3233/xst-2004-00118"
 
 - authors: "Cheul Muu Sim, Seung Wook Lee, Kwang Pyo Hong, Jong Kyu Cheon, Young Jin Kim, Joon Cheol Kim, Koichi Mochiki"
-  title: "Requirements of neutron tomography standardization for industrial applications"
+  title: "Requirements of Neutron Tomography Standardization for Industrial Application"
   venue: "Key Engineering Materials vol. 270-273 (2004), pp. 1376-1381"
   year: 2004
+  url: "https://doi.org/10.4028/www.scientific.net/kem.270-273.1376"
 
 - authors: "Seung Wook Lee, Joon Cheol Kim, Cheul Muu Sim, Kwang Pyo Hong, Jong Kyu Cheon, Chang Hee Lee, Young Jin Kim"
   title: "Development of a Neutron Tomography at HANARO"
   venue: "Key Engineering Materials vol. 270-273 (2004), pp. 2278-2283"
   year: 2004
+  url: "https://doi.org/10.4028/www.scientific.net/kem.270-273.2278"
 
 - authors: "Nikolay Kardjilov, Seung Wook Lee, Eberhard Lehman, In Cheol Lim, E. Steichele, Cheul Muu Sim, Peter Vontobel"
   title: "Applied phase-contrast radiography with polychromatic thermal neutrons"
   venue: "Key Engineering Materials vol. 270-273 (2004), pp. 1330-1336"
   year: 2004
+  url: "https://doi.org/10.4028/www.scientific.net/kem.270-273.1330"
 
 - authors: "Seung Wook Lee, Ge Wang"
-  title: "A Helical Half-Scan Cone-Beam CT Algorithm for Short Object Geometry in the Grangeat framework"
-  venue: "Medical Physics, vol. 31, no. 1, 2004"
+  title: "Grangeat-type helical half-scan computerized tomography algorithm for reconstruction of a short object"
+  venue: "Medical Physics, vol. 31, no. 1, pp. 4-16, 2004"
   year: 2004
+  url: "https://doi.org/10.1118/1.1625115"
 
 - authors: "Ge Wang and Seung Wook Lee"
   title: "Grangeat-type and Katsevich-type algorithms for cone-beam CT"
   venue: "Journal of CT Theory and Applications 12:45-55, 2003"
   year: 2003
+  url: "https://www.cttacn.org.cn/en/article/id/22780"
 
 - authors: "Seung Wook Lee, Ge Wang"
   title: "A Grangeat-Type Half-Scan Algorithm for Cone-Beam CT"
   venue: "Medical Physics, vol. 30, no. 4, pp. 689-700, 2003"
   year: 2003
+  url: "https://doi.org/10.1118/1.1562941"
 
 - authors: "Seung Wook Lee, Gyuseong Cho, Ge Wang"
-  title: "Study on artifacts with implementation of the Grangeat formula"
+  title: "Artifacts associated with implementation of the Grangeat formula"
   venue: "Medical Physics, vol. 29, no. 12, pp. 2871-2880, 2002"
   year: 2002
+  url: "https://doi.org/10.1118/1.1522748"
 
 - authors: "Wang G, Jiang M, Lee SW, Liu H, Hoffman EA"
   title: "Cone-beam reconstruction for micro-CT"
   venue: "Journal of CT Theory and Applications, vol. 11, pp. 7-11, 2002"
   year: 2002
+  url: "https://www.cttacn.org.cn/en/article/id/22829"
 
 - authors: "Tae-Hoon Lee, Gyuseong Cho, Hee Joon Kim, Seung Wook Lee, Wanno Lee, and Sang Hyo Han"
   title: "Analysis of 1/f Noise in CMOS Preamplifier with CDS Circuit"
   venue: "IEEE Transactions on Nuclear Science, vol. 49, no. 4, pp. 1819-1823, August 2002"
   year: 2002
+  url: "https://doi.org/10.1109/tns.2002.801514"
 
 - authors: "Seung Wook Lee, Ho Kyung Kim, Gyuseong Cho, Young Hoon Shin, Ye Yeon Won"
-  title: "A 3D microtomographic system with CMOS image sensor"
+  title: "A 3-D X-ray microtomographic system with a CMOS image sensor"
   venue: "IEEE Transactions on Nuclear Science, vol. 48, no. 4, pp. 1503-1505, August 2001"
   year: 2001
+  url: "https://doi.org/10.1109/23.958387"
 
 - authors: "H.K. Kim, G. Cho, S.W. Lee, Y.H. Shin, S.B. Wee"
   title: "Development and Evaluation of a Digital Radiographic System based on CMOS Image Sensor"
   venue: "IEEE Transactions on Nuclear Science, vol. 48, no. 3, pp. 662-666, June 2001"
   year: 2001
+  url: "https://doi.org/10.1109/23.940143"
 
 - authors: "Seung Wook Lee, Gyuseong Cho, Yong Sub Cho, Byong Ho Choi"
   title: "Simulation of Neutral Beam Tomography Using Maximum Entropy Method"
   venue: "Nuclear Instruments and Methods in Physics Research A 422, pp. 693-697, 1999"
   year: 1999
+  url: "https://doi.org/10.1016/s0168-9002(98)01019-5"
