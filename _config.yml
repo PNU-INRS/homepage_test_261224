@@ -30,7 +30,7 @@ rooms:
 address:
   ko: "(46241) 부산광역시 금정구 부산대학로63번길 2 부산대학교"
   en: "Pusan National University, 2 Busandaehak-ro 63beon-gil, Geumjeong-gu, Busan 46241, Korea"
-logo: "/assets/images/logo.svg"     # 연구실 로고 파일로 교체 가능 (svg/png)
+logo: "/assets/images/logo.png"     # 연구실 로고 (배경이 투명한 png 권장)
 og_image: "/assets/images/og-image.jpg"
 
 # --- 빌드 설정 (건드리지 않아도 됨) --------------------------

@@ -10,7 +10,6 @@
         <p class="member-role">{{ p.title[L] }}, {{ p.department[L] }}</p>
         <p class="member-topic">{{ p.interests[L] | join: " · " }}</p>
       </div>
-      <span class="pi-arrow">{% assign icon_name = "arrow" %}{% include icon.html %}</span>
     </a>
 
     {%- for g in site.data.members.groups %}
@@ -19,10 +18,8 @@
     <div class="member-grid">
       {%- for m in g.people %}
       {%- assign role = m.role | default: g.role %}
-      <article class="member-card">
-        <div class="avatar{% if m.photo %} has-photo{% endif %}" aria-hidden="true">
-          {%- if m.photo -%}<img src="{{ m.photo | relative_url }}" alt="" loading="lazy">{%- else -%}{{ m.name.en | slice: 0 }}{%- endif -%}
-        </div>
+      <article class="member-card{% if m.photo %} has-photo{% endif %}">
+        {%- if m.photo %}<img class="member-photo" src="{{ m.photo | relative_url }}" alt="" loading="lazy">{% endif %}
         <div class="member-info">
           <h3>{{ m.name[L] }}{% if L == 'ko' and m.name.ko != m.name.en %} <span class="name-en">{{ m.name.en }}</span>{% endif %}</h3>
           <p class="member-role">{{ role[L] }}</p>

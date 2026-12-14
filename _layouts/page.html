@@ -2,13 +2,13 @@
 layout: default
 ---
 {%- include vars.html -%}
-<section class="page-hero">
+<header class="page-head">
   <div class="container">
-    {%- if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ lp | append: '/' | relative_url }}">{{ t.home }}</a><span aria-hidden="true">/</span>{{ page.title }}</nav>
     <h1>{{ page.title }}</h1>
-    {%- if page.lead %}<p class="page-lead">{{ page.lead }}</p>{% endif %}
+    {%- if page.lead and page.lead != "" %}<p class="page-lead">{{ page.lead }}</p>{% endif %}
   </div>
-</section>
+</header>
 <div class="page-body">
 {{ content }}
 </div>

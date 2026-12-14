@@ -3,7 +3,7 @@
 ko:
   skip: "본문 바로가기"
   menu: "메뉴"
-  lang_switch: "ENG"
+  lang_switch: "English"
   lang_switch_label: "English"
   home: "홈"
   more: "더 보기"
@@ -64,7 +64,7 @@ ko:
 en:
   skip: "Skip to content"
   menu: "Menu"
-  lang_switch: "KOR"
+  lang_switch: "한국어"
   lang_switch_label: "한국어"
   home: "Home"
   more: "More"

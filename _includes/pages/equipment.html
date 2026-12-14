@@ -9,7 +9,7 @@
         {%- if e.specs %}
         <ul class="spec-list">{% for s in e.specs %}<li>{{ s }}</li>{% endfor %}</ul>
         {%- endif %}
-        {%- if e.location %}<p class="equip-loc">{% assign icon_name = "pin" %}{% include icon.html %}{{ e.location[L] }}</p>{% endif %}
+        {%- if e.location %}<p class="equip-loc">{{ e.location[L] }}</p>{% endif %}
       </div>
       <div class="equip-gallery">
         {%- for img in e.images %}

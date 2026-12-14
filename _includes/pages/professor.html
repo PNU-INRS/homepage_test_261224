@@ -6,11 +6,11 @@
       <img class="prof-photo" src="{{ p.photo | relative_url }}" alt="{{ p.name[L] }}">
       <h2 class="prof-name">{{ p.name[L] }}{% if L == 'ko' %} <span>{{ p.name.en }}</span>{% endif %}</h2>
       <p class="prof-role">{{ p.title[L] }}, {{ p.degree }}<br>{{ p.department[L] }}</p>
-      <ul class="contact-list">
-        <li>{% assign icon_name = "mail" %}{% include icon.html %}<a href="mailto:{{ p.email }}">{{ p.email }}</a></li>
-        <li>{% assign icon_name = "pin" %}{% include icon.html %}<span>{{ p.office[L] }}<br><small>{{ p.address[L] }}</small></span></li>
-        <li>{% assign icon_name = "external" %}{% include icon.html %}<a href="{{ p.scholar }}" target="_blank" rel="noopener">{{ t.scholar }}</a></li>
-      </ul>
+      <dl class="contact-list">
+        <dt>Email</dt><dd><a href="mailto:{{ p.email }}">{{ p.email }}</a></dd>
+        <dt>{{ t.office }}</dt><dd>{{ p.office[L] }}<br><small>{{ p.address[L] }}</small></dd>
+        <dt>Web</dt><dd><a href="{{ p.scholar }}" target="_blank" rel="noopener">{{ t.scholar }}</a></dd>
+      </dl>
     </aside>
     <div class="prof-body">
       <h2 class="block-title">{{ t.interests }}</h2>

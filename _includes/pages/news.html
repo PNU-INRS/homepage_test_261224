@@ -6,7 +6,7 @@
       <li class="news-entry{% if n.image %} has-image{% endif %}">
         <div class="news-meta">
           <span class="news-date">{{ n.date }}</span>
-          <span class="tag tag-{{ n.category }}">{{ t.cat[n.category] }}</span>
+          <span class="news-cat">{{ t.cat[n.category] }}</span>
         </div>
         <div class="news-body">
           <h2 class="news-title">{% if n.link %}<a href="{{ n.link }}" target="_blank" rel="noopener">{{ n.title[L] }}</a>{% else %}{{ n.title[L] }}{% endif %}</h2>

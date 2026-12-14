@@ -3,10 +3,10 @@
 <header class="site-header" id="top">
   <div class="container header-inner">
     <a class="brand" href="{{ lp | append: '/' | relative_url }}" aria-label="{{ site.short_name }} {{ t.home }}">
-      <img src="{{ site.logo | relative_url }}" alt="" width="36" height="36">
+      <img class="brand-logo" src="{{ site.logo | relative_url }}" alt="IRSL" width="66" height="40">
       <span class="brand-text">
-        <strong>{{ site.short_name }}</strong>
-        <small>{{ site.lab_name[L] }}</small>
+        <strong>{{ site.lab_name[L] }}</strong>
+        <small>{{ site.university[L] }}</small>
       </span>
     </a>
 

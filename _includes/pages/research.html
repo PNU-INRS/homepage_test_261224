@@ -5,7 +5,7 @@
     <div class="area-grid">
       {%- for a in site.data.research.areas %}
       <article class="area-card">
-        <div class="area-icon">{% assign icon_name = a.icon %}{% include icon.html %}</div>
+        <span class="area-no">0{{ forloop.index }}</span>
         <h3>{{ a.title[L] }}</h3>
         {%- if L == 'ko' %}<p class="area-sub">{{ a.sub }}</p>{% endif %}
         <ul>
