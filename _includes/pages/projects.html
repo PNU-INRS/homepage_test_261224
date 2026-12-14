@@ -1,0 +1,34 @@
+{%- include vars.html -%}
+{%- assign active = site.data.projects | where_exp: "x", "x.status != 'completed'" -%}
+{%- assign done = site.data.projects | where: "status", "completed" -%}
+<section class="section">
+  <div class="container narrow">
+    {%- assign kinds = "pi,participating" | split: "," -%}
+    {%- for k in kinds %}
+    {%- assign list = active | where: "type", k -%}
+    {%- if list.size > 0 %}
+    <h2 class="group-title">{% if k == 'pi' %}{{ t.pi_projects }}{% else %}{{ t.part_projects }}{% endif %}</h2>
+    <div class="project-list">
+      {%- for p in list %}
+      <article class="project-card">
+        <span class="tag {% if k == 'pi' %}tag-pi{% else %}tag-part{% endif %}">{% if k == 'pi' %}{{ t.pi_badge }}{% else %}{{ t.part_badge }}{% endif %}</span>
+        <h3>{{ p.title[L] }}</h3>
+        <p>{{ p.desc[L] }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+    {%- endfor %}
+    {%- if done.size > 0 %}
+    <h2 class="group-title">{{ t.done_projects }}</h2>
+    <div class="project-list">
+      {%- for p in done %}
+      <article class="project-card is-done">
+        <h3>{{ p.title[L] }}</h3>
+        <p>{{ p.desc[L] }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+  </div>
+</section>

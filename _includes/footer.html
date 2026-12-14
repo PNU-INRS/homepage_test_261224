@@ -1,0 +1,33 @@
+{%- include vars.html -%}
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="{{ lp | append: '/' | relative_url }}">
+        <img src="{{ site.logo | relative_url }}" alt="" width="36" height="36">
+        <span class="brand-text"><strong>{{ site.short_name }}</strong><small>{{ site.lab_name[L] }}</small></span>
+      </a>
+      <p>{{ site.university[L] }}</p>
+    </div>
+    <div>
+      <h2 class="footer-title">{{ t.office }}</h2>
+      <ul class="footer-list">
+        {%- for r in site.rooms %}
+        <li>{{ r[L] }}</li>
+        {%- endfor %}
+        <li>{{ site.address[L] }}</li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title">{{ t.footer_contact }}</h2>
+      <ul class="footer-list">
+        <li><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></li>
+        <li><a href="{{ site.data.professor.scholar }}" target="_blank" rel="noopener">{{ t.scholar }}</a></li>
+        <li><a href="{{ lp | append: '/join.html' | relative_url }}">{{ t.join_cta_button }}</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; {{ site.time | date: '%Y' }} {{ site.lab_name.en }} ({{ site.short_name }}), Pusan National University.</span>
+    <a href="#top">↑ Top</a>
+  </div>
+</footer>

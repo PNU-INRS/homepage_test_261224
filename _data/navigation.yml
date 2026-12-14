@@ -1,0 +1,30 @@
+# ==========================================================
+#  상단 메뉴 (Navigation)
+# ----------------------------------------------------------
+#  url 은 한국어 페이지 기준입니다. 영어 페이지는 자동으로 /en 이 붙습니다.
+#  children 이 있으면 드롭다운 메뉴가 됩니다.
+# ==========================================================
+
+- title: { ko: "연구실", en: "About" }
+  children:
+    - { title: { ko: "연구실 소개", en: "Introduction" }, url: "/intro.html" }
+    - { title: { ko: "지도교수", en: "Professor" }, url: "/professor_intro.html" }
+    - { title: { ko: "구성원", en: "Members" }, url: "/members.html" }
+    - { title: { ko: "졸업생", en: "Alumni" }, url: "/alumni.html" }
+
+- title: { ko: "연구", en: "Research" }
+  children:
+    - { title: { ko: "연구 분야", en: "Research Areas" }, url: "/research_list.html" }
+    - { title: { ko: "연구 과제", en: "Projects" }, url: "/projects.html" }
+    - { title: { ko: "연구 장비", en: "Equipment" }, url: "/equipment.html" }
+
+- { title: { ko: "논문", en: "Publications" }, url: "/publications.html" }
+
+- title: { ko: "소식", en: "News" }
+  children:
+    - { title: { ko: "연구실 소식", en: "News" }, url: "/news.html" }
+    - { title: { ko: "연구실 라이프", en: "Lab Life" }, url: "/research_life.html" }
+
+- { title: { ko: "수업", en: "Courses" }, url: "/courses.html" }
+
+- { title: { ko: "학생 모집", en: "Join Us" }, url: "/join.html", highlight: true }

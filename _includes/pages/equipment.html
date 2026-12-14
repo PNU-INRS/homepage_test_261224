@@ -1,0 +1,24 @@
+{%- include vars.html -%}
+<section class="section">
+  <div class="container">
+    {%- for e in site.data.equipment %}
+    <article class="equip">
+      <div class="equip-text">
+        <h2>{{ e.title[L] }}</h2>
+        <p>{{ e.desc[L] }}</p>
+        {%- if e.specs %}
+        <ul class="spec-list">{% for s in e.specs %}<li>{{ s }}</li>{% endfor %}</ul>
+        {%- endif %}
+        {%- if e.location %}<p class="equip-loc">{% assign icon_name = "pin" %}{% include icon.html %}{{ e.location[L] }}</p>{% endif %}
+      </div>
+      <div class="equip-gallery">
+        {%- for img in e.images %}
+        <button type="button" class="gallery-item{% if forloop.first %} is-main{% endif %}" data-lightbox="{{ img | relative_url }}" data-group="equip-{{ forloop.parentloop.index }}" data-caption="{{ e.title[L] }}">
+          <img src="{{ img | relative_url }}" alt="{{ e.title[L] }}" loading="lazy">
+        </button>
+        {%- endfor %}
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>

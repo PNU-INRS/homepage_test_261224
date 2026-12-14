@@ -1,0 +1,63 @@
+# ==========================================================
+#  구성원 (Members)
+# ----------------------------------------------------------
+#  groups 순서대로 화면에 표시됩니다. 사람을 추가하려면 해당 그룹의
+#  people 아래에 블록을 복사해서 붙이세요.
+#
+#  - name: { ko: "홍길동", en: "Gildong Hong" }
+#    topic: "연구 주제 (영문 그대로 양쪽에 표시)"
+#    note: { ko: "OO 파견 연구 중", en: "Visiting Researcher at OO" }   # 선택
+#    email: "someone@pusan.ac.kr"                                      # 선택
+#    photo: "/assets/images/people/파일명.jpg"                          # 선택, 없으면 이니셜 표시
+#
+#  졸업하면 이 파일에서 지우고 alumni.yml 에 추가하세요.
+# ==========================================================
+
+groups:
+  - id: postdoc
+    title: { ko: "박사후연구원", en: "Postdoctoral Researchers" }
+    role: { ko: "박사후연구원", en: "Postdoctoral Researcher" }
+    people:
+      - name: { ko: "Amin Khaliq", en: "Amin Khaliq" }
+        topic: "Fusion of X-ray and neutron imaging modalities to enable advanced AI-driven analysis"
+
+  - id: phd
+    title: { ko: "박사과정", en: "Ph.D. Students" }
+    role: { ko: "박사과정", en: "Ph.D. Student" }
+    people:
+      - name: { ko: "김대승", en: "Daeseung Kim" }
+        topic: "Differentiable Forward Modeling for Talbot-Lau Neutron Phase Imaging"
+        note: { ko: "KAIST 파견 연구 중", en: "Visiting Researcher at KAIST" }
+      - name: { ko: "손준영", en: "Junyoung Son" }
+        topic: "Deep Bragg Edge Profiling for Strain Mapping in Neutron Transmission Imaging"
+        note: { ko: "한국원자력연구원 파견 연구 중", en: "Visiting Researcher at KAERI" }
+      - name: { ko: "이태규", en: "Taegyu Lee" }
+        role: { ko: "박사과정 (Part-time)", en: "Ph.D. Student (Part-time)" }
+        topic: ""
+        note: { ko: "한국기초과학지원연구원 (KBSI)", en: "Korea Basic Science Institute (KBSI)" }
+
+  - id: ms
+    title: { ko: "석사과정", en: "M.S. Students" }
+    role: { ko: "석사과정", en: "M.S. Student" }
+    people:
+      - name: { ko: "조민영", en: "Minyeong Jo" }
+        topic: "Physically Reliable Multimodal Fusion of Neutron and X-ray Imaging"
+
+  - id: undergrad
+    title: { ko: "학부연구생", en: "Undergraduate Researchers" }
+    role: { ko: "학부연구생", en: "Undergraduate Researcher" }
+    people:
+      - name: { ko: "김관우", en: "Kwanwoo Kim" }
+        topic: "Physics-Grounded Operator Learning for Sparse-View X-ray CT Reconstruction with Reliability Assessment"
+      - name: { ko: "임성현", en: "Seonghyeon Lim" }
+        topic: "AI-Driven Autonomous Imaging for Automated Experimental Acquisition Workflows"
+      - name: { ko: "정환석", en: "Hwanseok Jeong" }
+        topic: "Development of a 6-DoF Robotic Positioning System for High-Precision Radiation Irradiation"
+      - name: { ko: "금동엽", en: "Dongyup Geum" }
+        topic: "Bidirectional Phase Retrieval Using Noise2Noise"
+      - name: { ko: "김승우", en: "Seungwoo Kim" }
+        topic: "Physics-Grounded Operator Learning for XN Fusion Sparse-View CT"
+      - name: { ko: "이재윤", en: "Jaeyoon Lee" }
+        topic: "Physics-Grounded Operator Learning for Sparse-View X-ray CT Reconstruction with Reliability Assessment"
+      - name: { ko: "김아영", en: "Ahyoung Kim" }
+        topic: "Tomographic Reconstruction and Cross-Modal Registration for Neutron and X-ray CT"

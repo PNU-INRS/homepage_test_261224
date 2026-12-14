@@ -1,0 +1,10 @@
+# 메인 화면 오른쪽 사진 슬라이드 (위에서부터 순서대로, 5초마다 전환)
+slides:
+  - src: "/assets/images/life/2026-10-itmnr10/group-2.jpg"
+    caption: { ko: "ITMNR-10 국제학회, 2026", en: "ITMNR-10, 2026" }
+  - src: "/assets/images/equipment/talint-3109.jpg"
+    caption: { ko: "X선 회절 간섭계 (talint edu)", en: "X-ray grating interferometer (talint edu)" }
+  - src: "/assets/images/life/2026-03-seminar/group-1.jpg"
+    caption: { ko: "김영주 박사 초청 세미나, 2026", en: "Invited seminar, 2026" }
+  - src: "/assets/images/equipment/workstation-inside.jpg"
+    caption: { ko: "GPU 워크스테이션", en: "GPU workstation" }

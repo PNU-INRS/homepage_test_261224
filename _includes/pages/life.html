@@ -1,0 +1,28 @@
+{%- include vars.html -%}
+{%- assign cats = "all,conference,seminar,social,space" | split: "," -%}
+<section class="section">
+  <div class="container">
+    <div class="filter-chips" role="group" aria-label="Filter">
+      {%- for c in cats %}
+      <button type="button" class="chip-btn{% if c == 'all' %} is-active{% endif %}" data-filter="{{ c }}" aria-pressed="{% if c == 'all' %}true{% else %}false{% endif %}">{{ t.gallery_cat[c] }}</button>
+      {%- endfor %}
+    </div>
+    {%- for album in site.data.gallery %}
+    <section class="album" data-category="{{ album.category }}">
+      <header class="album-head">
+        <h2>{{ album.title[L] }}</h2>
+        <span class="album-meta">{% if album.date %}{{ album.date }} · {% endif %}{{ album.photos.size }}{% if L == 'ko' %}{{ t.photos }}{% else %} {{ t.photos }}{% endif %}</span>
+      </header>
+      <div class="gallery-grid">
+        {%- for ph in album.photos %}
+        {%- if ph.caption %}{%- assign cap = ph.caption[L] -%}{%- else -%}{%- assign cap = album.title[L] -%}{%- endif %}
+        <button type="button" class="gallery-item" data-lightbox="{{ ph.src | relative_url }}" data-group="{{ album.title.en | slugify }}" data-caption="{{ cap | escape }}">
+          <img src="{{ ph.src | relative_url }}" alt="{{ cap | escape }}" loading="lazy">
+          {%- if ph.caption %}<span class="gallery-cap">{{ ph.caption[L] }}</span>{% endif %}
+        </button>
+        {%- endfor %}
+      </div>
+    </section>
+    {%- endfor %}
+  </div>
+</section>

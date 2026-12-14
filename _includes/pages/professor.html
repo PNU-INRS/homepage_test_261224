@@ -1,0 +1,36 @@
+{%- include vars.html -%}
+{%- assign p = site.data.professor -%}
+<section class="section">
+  <div class="container prof-grid">
+    <aside class="prof-card">
+      <img class="prof-photo" src="{{ p.photo | relative_url }}" alt="{{ p.name[L] }}">
+      <h2 class="prof-name">{{ p.name[L] }}{% if L == 'ko' %} <span>{{ p.name.en }}</span>{% endif %}</h2>
+      <p class="prof-role">{{ p.title[L] }}, {{ p.degree }}<br>{{ p.department[L] }}</p>
+      <ul class="contact-list">
+        <li>{% assign icon_name = "mail" %}{% include icon.html %}<a href="mailto:{{ p.email }}">{{ p.email }}</a></li>
+        <li>{% assign icon_name = "pin" %}{% include icon.html %}<span>{{ p.office[L] }}<br><small>{{ p.address[L] }}</small></span></li>
+        <li>{% assign icon_name = "external" %}{% include icon.html %}<a href="{{ p.scholar }}" target="_blank" rel="noopener">{{ t.scholar }}</a></li>
+      </ul>
+    </aside>
+    <div class="prof-body">
+      <h2 class="block-title">{{ t.interests }}</h2>
+      <ul class="chip-list">
+        {%- for i in p.interests[L] %}<li class="chip">{{ i }}</li>{% endfor %}
+      </ul>
+
+      <h2 class="block-title">{{ t.experience }}</h2>
+      <ol class="timeline">
+        {%- for e in p.experience %}
+        <li><span class="tl-period">{{ e.period }}</span><span class="tl-desc">{{ e.desc }}</span></li>
+        {%- endfor %}
+      </ol>
+
+      <h2 class="block-title">{{ t.education }}</h2>
+      <ol class="timeline">
+        {%- for e in p.education %}
+        <li><span class="tl-period">{{ e.period }}</span><span class="tl-desc">{{ e.desc }}</span></li>
+        {%- endfor %}
+      </ol>
+    </div>
+  </div>
+</section>

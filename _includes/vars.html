@@ -1,0 +1,3 @@
+{%- assign L = page.lang | default: 'ko' -%}
+{%- assign t = site.data.i18n[L] -%}
+{%- if L == 'en' -%}{%- assign lp = '/en' -%}{%- else -%}{%- assign lp = '' -%}{%- endif -%}

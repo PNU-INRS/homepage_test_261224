@@ -1,0 +1,36 @@
+{%- include vars.html -%}
+<section class="section">
+  <div class="container">
+    <h2 class="group-title">{{ t.core_areas }}</h2>
+    <div class="area-grid">
+      {%- for a in site.data.research.areas %}
+      <article class="area-card">
+        <div class="area-icon">{% assign icon_name = a.icon %}{% include icon.html %}</div>
+        <h3>{{ a.title[L] }}</h3>
+        {%- if L == 'ko' %}<p class="area-sub">{{ a.sub }}</p>{% endif %}
+        <ul>
+          {%- for p in a.points[L] %}<li>{{ p }}</li>{% endfor %}
+        </ul>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="group-title">{{ t.research_topics }}</h2>
+    <div class="topic-list">
+      {%- for r in site.data.research.topics %}
+      <article class="topic-card">
+        <button class="topic-media" type="button" data-lightbox="{{ r.image | relative_url }}" data-caption="{{ r.title }}">
+          <img src="{{ r.image | relative_url }}" alt="{{ r.title }}" loading="lazy">
+        </button>
+        <div class="topic-text">
+          <h3>{{ r.title }}</h3>
+          <p>{{ r.desc[L] }}</p>
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

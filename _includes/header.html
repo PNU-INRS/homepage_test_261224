@@ -1,0 +1,47 @@
+{%- include vars.html -%}
+{%- if L == 'en' -%}{%- assign alt_url = page.url | remove_first: '/en' -%}{%- else -%}{%- assign alt_url = page.url | prepend: '/en' -%}{%- endif -%}
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="{{ lp | append: '/' | relative_url }}" aria-label="{{ site.short_name }} {{ t.home }}">
+      <img src="{{ site.logo | relative_url }}" alt="" width="36" height="36">
+      <span class="brand-text">
+        <strong>{{ site.short_name }}</strong>
+        <small>{{ site.lab_name[L] }}</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">{{ t.menu }}</span>
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="{{ t.menu }}">
+      <ul class="nav-list">
+        {%- for item in site.data.navigation -%}
+          {%- if item.children -%}
+            {%- assign group_active = false -%}
+            {%- for c in item.children -%}
+              {%- assign c_url = lp | append: c.url -%}
+              {%- if page.url == c_url -%}{%- assign group_active = true -%}{%- endif -%}
+            {%- endfor %}
+        <li class="nav-item has-children{% if group_active %} is-active{% endif %}">
+          <button class="nav-link nav-parent" type="button" aria-expanded="false">{{ item.title[L] }}<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="dropdown">
+            {%- for c in item.children -%}
+              {%- assign c_url = lp | append: c.url %}
+            <li><a href="{{ c_url | relative_url }}"{% if page.url == c_url %} aria-current="page"{% endif %}>{{ c.title[L] }}</a></li>
+            {%- endfor %}
+          </ul>
+        </li>
+          {%- else -%}
+            {%- assign i_url = lp | append: item.url %}
+        <li class="nav-item{% if page.url == i_url %} is-active{% endif %}">
+          <a class="nav-link{% if item.highlight %} nav-cta{% endif %}" href="{{ i_url | relative_url }}"{% if page.url == i_url %} aria-current="page"{% endif %}>{{ item.title[L] }}</a>
+        </li>
+          {%- endif -%}
+        {%- endfor %}
+      </ul>
+      <a class="lang-switch" href="{{ alt_url | relative_url }}" hreflang="{% if L == 'en' %}ko{% else %}en{% endif %}" aria-label="{{ t.lang_switch_label }}">{{ t.lang_switch }}</a>
+    </nav>
+  </div>
+</header>

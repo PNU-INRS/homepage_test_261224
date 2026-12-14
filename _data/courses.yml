@@ -1,0 +1,37 @@
+# ==========================================================
+#  개설 수업 (Courses)
+# ==========================================================
+
+undergrad:
+  - title: { ko: "방사선공학개론", en: "Introduction to Radiological Engineering" }
+    credits: 3
+    desc:
+      ko: "방사선 공학의 기초 개념과 원리를 학습하고, 다양한 응용 분야를 탐구합니다."
+      en: "Fundamental concepts and principles of radiation engineering and its diverse applications."
+  - title: { ko: "방사선보건물리", en: "Radiation Health Physics" }
+    credits: 3
+    desc:
+      ko: "방사선이 인체에 미치는 영향과 방사선 방호 및 안전 관리 원칙을 배웁니다."
+      en: "Biological effects of radiation on the human body, and principles of radiation protection and safety management."
+
+graduate:
+  - title: { ko: "방사선공학", en: "Radiation Engineering" }
+    credits: 3
+    desc:
+      ko: "방사선 발생, 상호작용, 측정 및 응용에 대한 심화된 공학적 지식을 다룹니다."
+      en: "In-depth engineering of radiation generation, interactions, measurement and applications."
+  - title: { ko: "방사선빔응용공학", en: "Radiation Beam Application Engineering" }
+    credits: 3
+    desc:
+      ko: "방사선 빔의 생성, 제어 및 다양한 산업, 의료 분야 응용 기술을 학습합니다."
+      en: "Generation and control of radiation beams and their industrial and medical applications."
+  - title: { ko: "방사선영상처리", en: "Radiation Image Processing" }
+    credits: 3
+    desc:
+      ko: "방사선 영상을 획득하고 분석, 개선하는 다양한 영상 처리 기법을 심층적으로 다룹니다."
+      en: "Image processing techniques for acquiring, analyzing and enhancing radiographic images."
+  - title: { ko: "방사선물리및방호", en: "Radiation Physics and Shielding" }
+    credits: 3
+    desc:
+      ko: "방사선 물리의 기본 원리와 방사선 방호 및 안전 관리에 대한 전문 지식을 습득합니다."
+      en: "Principles of radiation physics, radiation shielding and safety management."

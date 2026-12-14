@@ -1,0 +1,26 @@
+# ==========================================================
+#  연구 장비 (Equipment)
+# ==========================================================
+
+- title: { ko: "고성능 GPU 워크스테이션", en: "High-Performance GPU Workstations" }
+  desc:
+    ko: "딥러닝 모델 학습과 대규모 영상 데이터 분석을 위해 여러 대의 GPU 워크스테이션을 운용하고 있습니다."
+    en: "We operate several GPU workstations for deep learning model training and large-scale image data analysis."
+  specs:
+    - "Dual NVIDIA RTX A6000 48GB"
+    - "NVIDIA RTX 6000 Ada 48GB"
+    - "NVIDIA RTX PRO 5000 Blackwell 48GB"
+  images:
+    - "/assets/images/equipment/workstation-6000ada.jpg"
+    - "/assets/images/equipment/workstation-inside.jpg"
+    - "/assets/images/equipment/workstation-running.jpg"
+
+- title: { ko: "X선 회절 간섭계 (talint edu)", en: "X-ray Grating Interferometer (talint edu)" }
+  desc:
+    ko: "talint edu는 X선 회절 간섭계를 활용하여 물질의 미세 구조를 비파괴적으로 분석하는 장비입니다. 흡수·위상·암시야 영상을 동시에 획득하여 재료 과학 및 영상 연구에 활용합니다."
+    en: "talint edu is an X-ray grating interferometer for non-destructive analysis of material microstructures, acquiring absorption, phase and dark-field images simultaneously for materials and imaging research."
+  location: { ko: "제3공학관 3109호", en: "Room 3109, Engineering Building 3" }
+  images:
+    - "/assets/images/equipment/talint-3109.jpg"
+    - "/assets/images/equipment/talint-edu-1.jpg"
+    - "/assets/images/equipment/talint-edu-2.jpg"

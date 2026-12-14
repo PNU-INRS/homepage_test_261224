@@ -1,0 +1,25 @@
+{%- include vars.html -%}
+<section class="section">
+  <div class="container">
+    <h2 class="group-title">{{ t.phd_alumni }}</h2>
+    <div class="logo-grid">
+      {%- for a in site.data.alumni.phd %}
+      <article class="logo-card">
+        <div class="logo-box"><img src="{{ a.logo | relative_url }}" alt="{{ a.org[L] }}" loading="lazy"></div>
+        <h3>{{ a.org[L] }}</h3>
+        {%- if a.role %}<p>{{ a.role[L] }}</p>{% endif %}
+      </article>
+      {%- endfor %}
+    </div>
+    <h2 class="group-title">{{ t.ms_alumni }}</h2>
+    <div class="logo-grid">
+      {%- for a in site.data.alumni.ms %}
+      <article class="logo-card">
+        <div class="logo-box"><img src="{{ a.logo | relative_url }}" alt="{{ a.org[L] }}" loading="lazy"></div>
+        <h3>{{ a.org[L] }}</h3>
+        {%- if a.role %}<p>{{ a.role[L] }}</p>{% endif %}
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

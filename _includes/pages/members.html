@@ -1,0 +1,39 @@
+{%- include vars.html -%}
+{%- assign p = site.data.professor -%}
+<section class="section">
+  <div class="container">
+    <h2 class="group-title">{% if L == 'en' %}Principal Investigator{% else %}지도교수{% endif %}</h2>
+    <a class="pi-card" href="{{ lp | append: '/professor_intro.html' | relative_url }}">
+      <img src="{{ p.photo | relative_url }}" alt="{{ p.name[L] }}" loading="lazy">
+      <div>
+        <h3>{{ p.name[L] }}</h3>
+        <p class="member-role">{{ p.title[L] }}, {{ p.department[L] }}</p>
+        <p class="member-topic">{{ p.interests[L] | join: " · " }}</p>
+      </div>
+      <span class="pi-arrow">{% assign icon_name = "arrow" %}{% include icon.html %}</span>
+    </a>
+
+    {%- for g in site.data.members.groups %}
+    {%- if g.people.size > 0 %}
+    <h2 class="group-title">{{ g.title[L] }} <span class="count">{{ g.people.size }}</span></h2>
+    <div class="member-grid">
+      {%- for m in g.people %}
+      {%- assign role = m.role | default: g.role %}
+      <article class="member-card">
+        <div class="avatar{% if m.photo %} has-photo{% endif %}" aria-hidden="true">
+          {%- if m.photo -%}<img src="{{ m.photo | relative_url }}" alt="" loading="lazy">{%- else -%}{{ m.name.en | slice: 0 }}{%- endif -%}
+        </div>
+        <div class="member-info">
+          <h3>{{ m.name[L] }}{% if L == 'ko' and m.name.ko != m.name.en %} <span class="name-en">{{ m.name.en }}</span>{% endif %}</h3>
+          <p class="member-role">{{ role[L] }}</p>
+          <p class="member-topic">{% if m.topic and m.topic != "" %}{{ m.topic }}{% else %}<span class="muted">{{ t.tbd }}</span>{% endif %}</p>
+          {%- if m.note %}<p class="member-note">{{ m.note[L] }}</p>{% endif %}
+          {%- if m.email %}<p class="member-email"><a href="mailto:{{ m.email }}">{{ m.email }}</a></p>{% endif %}
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+    {%- endfor %}
+  </div>
+</section>

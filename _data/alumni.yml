@@ -1,0 +1,42 @@
+# ==========================================================
+#  졸업생 진출 현황 (Alumni)
+# ----------------------------------------------------------
+#  - org:  { ko: "기관명", en: "Organization" }
+#    role: { ko: "직위", en: "Position" }          # 선택
+#    logo: "/assets/images/alumni/파일명.png"     # 가로 480px 이하 권장
+# ==========================================================
+
+phd:
+  - org: { ko: "미국 표준과학연구원 (NIST)", en: "NIST, USA" }
+    role: { ko: "Postdoctoral Researcher", en: "Postdoctoral Researcher" }
+    logo: "/assets/images/alumni/nist.png"
+  - org: { ko: "한국원자력연구원", en: "KAERI" }
+    role: { ko: "선임연구원", en: "Senior Researcher" }
+    logo: "/assets/images/alumni/kaeri.png"
+  - org: { ko: "한국세라믹기술원", en: "KICET" }
+    role: { ko: "연구원", en: "Researcher" }
+    logo: "/assets/images/alumni/kicet.png"
+  - org: { ko: "포스코기술연구원", en: "POSCO Technical Research Lab" }
+    role: { ko: "연구원", en: "Researcher" }
+    logo: "/assets/images/alumni/posco.jpg"
+  - org: { ko: "바텍", en: "VATECH Co., Ltd." }
+    role: { ko: "연구개발팀", en: "R&D Team" }
+    logo: "/assets/images/alumni/vatech.png"
+
+ms:
+  - org: { ko: "오스템임플란트", en: "Osstem Implant" }
+    logo: "/assets/images/alumni/osstem.png"
+  - org: { ko: "제노레이", en: "Genoray Co., Ltd." }
+    logo: "/assets/images/alumni/genoray.png"
+  - org: { ko: "현대로템", en: "Hyundai Rotem" }
+    logo: "/assets/images/alumni/rotem.png"
+  - org: { ko: "한국서부발전", en: "Korea Western Power" }
+    logo: "/assets/images/alumni/kowepo.png"
+  - org: { ko: "네쓰", en: "NESS Co., Ltd." }
+    logo: "/assets/images/alumni/ness.jpg"
+  - org: { ko: "한국수력원자력", en: "KHNP" }
+    logo: "/assets/images/alumni/khnp.jpg"
+  - org: { ko: "HDX", en: "HDX Corporation" }
+    logo: "/assets/images/alumni/hdx.jpg"
+  - org: { ko: "한국원자력환경공단", en: "KORAD" }
+    logo: "/assets/images/alumni/korad.png"

@@ -1,0 +1,79 @@
+# ==========================================================
+#  연구실 라이프 사진첩 (Gallery)
+# ----------------------------------------------------------
+#  앨범 단위로 묶습니다. 새 앨범은 "맨 위"에 추가하세요.
+#  사진은 assets/images/life/ 아래 새 폴더를 만들어 올리면 됩니다.
+#  (가로 1800px 이하, 파일 이름은 영문·숫자·하이픈 권장)
+#
+#  - title: { ko: "앨범 제목", en: "Album title" }
+#    date: "2027.03"                      # 선택
+#    category: conference                # conference / seminar / social / space
+#    photos:
+#      - src: "/assets/images/life/폴더/사진.jpg"
+#        caption: { ko: "설명", en: "Caption" }   # 선택
+# ==========================================================
+
+- title: { ko: "ITMNR-10 국제학회", en: "ITMNR-10 Conference" }
+  date: "2026.10"
+  category: conference
+  photos:
+    - src: "/assets/images/life/2026-10-itmnr10/poster-minyeong.jpg"
+      caption: { ko: "조민영 포스터 발표", en: "Poster by Minyeong Jo" }
+    - src: "/assets/images/life/2026-10-itmnr10/poster-kwanwoo.jpg"
+      caption: { ko: "김관우 포스터 발표", en: "Poster by Kwanwoo Kim" }
+    - src: "/assets/images/life/2026-10-itmnr10/ill.jpg"
+      caption: { ko: "ILL 방문", en: "Visit to ILL" }
+    - src: "/assets/images/life/2026-10-itmnr10/group-1.jpg"
+    - src: "/assets/images/life/2026-10-itmnr10/group-2.jpg"
+
+- title: { ko: "김영주 박사 초청 세미나", en: "Invited Seminar by Dr. Youngju Kim" }
+  date: "2026.03.21"
+  category: seminar
+  photos:
+    - src: "/assets/images/life/2026-03-seminar/group-1.jpg"
+    - src: "/assets/images/life/2026-03-seminar/speaker-1.jpg"
+    - src: "/assets/images/life/2026-03-seminar/speaker-2.jpg"
+    - src: "/assets/images/life/2026-03-seminar/slides.jpg"
+    - src: "/assets/images/life/2026-03-seminar/group-4.jpg"
+    - src: "/assets/images/life/2026-03-seminar/lunch-1.jpg"
+    - src: "/assets/images/life/2026-03-seminar/lunch-2.jpg"
+
+- title: { ko: "학술대회 발표 및 수상", en: "Conferences & Awards" }
+  category: conference
+  photos:
+    - src: "/assets/images/life/conference/award-oh.jpg"
+      caption: { ko: "오오성 박사 수상", en: "Award to Dr. Ohsung Oh" }
+    - src: "/assets/images/life/conference/xnpig.jpg"
+      caption: { ko: "XNPIG 학회", en: "XNPIG Conference" }
+    - src: "/assets/images/life/conference/ieee-poster.jpg"
+      caption: { ko: "IEEE 학회 포스터 발표", en: "Poster at IEEE conference" }
+    - src: "/assets/images/life/conference/talk.jpg"
+      caption: { ko: "학회 발표", en: "Conference talk" }
+
+- title: { ko: "함께하는 시간", en: "Together" }
+  category: social
+  photos:
+    - src: "/assets/images/life/social/dinner.jpg"
+    - src: "/assets/images/life/social/dongbaek-1.jpg"
+      caption: { ko: "동백섬", en: "Dongbaek Island" }
+    - src: "/assets/images/life/social/dongbaek-2.jpg"
+      caption: { ko: "동백섬", en: "Dongbaek Island" }
+    - src: "/assets/images/life/social/x-the-sky.jpg"
+      caption: { ko: "부산 엑스더스카이", en: "BUSAN X the SKY" }
+    - src: "/assets/images/life/social/view.jpg"
+    - src: "/assets/images/life/social/thumbs-up.jpg"
+    - src: "/assets/images/life/social/shabu.jpg"
+
+- title: { ko: "연구 공간", en: "Our Spaces" }
+  category: space
+  photos:
+    - src: "/assets/images/life/room119-desks.jpg"
+      caption: { ko: "기계관 119호 개인석", en: "Room 119, desks" }
+    - src: "/assets/images/life/room119-meeting.jpg"
+      caption: { ko: "기계관 119호 회의실", en: "Room 119, meeting room" }
+    - src: "/assets/images/life/room3109-desks.jpg"
+      caption: { ko: "제3공학관 3109호 개인석", en: "Room 3109, desks" }
+    - src: "/assets/images/life/room3109-lab.jpg"
+      caption: { ko: "제3공학관 3109호 실험실", en: "Room 3109, laboratory" }
+    - src: "/assets/images/equipment/talint-3109.jpg"
+      caption: { ko: "X선 회절 간섭계 (talint edu)", en: "X-ray grating interferometer (talint edu)" }

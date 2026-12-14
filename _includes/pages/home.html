@@ -1,0 +1,113 @@
+{%- include vars.html -%}
+{%- assign pubs = site.data.publications -%}
+{%- assign member_count = 0 -%}{%- for g in site.data.members.groups -%}{%- assign member_count = member_count | plus: g.people.size -%}{%- endfor -%}
+{%- assign alumni_count = site.data.alumni.phd.size | plus: site.data.alumni.ms.size -%}
+
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow eyebrow-light">{{ site.university[L] }}</p>
+      <h1 class="hero-title">
+        {%- if L == 'en' -%}
+        Seeing the invisible<br>with <span class="accent">X-rays, neutrons</span> and AI
+        {%- else -%}
+        X선·중성자 영상과 AI로<br><span class="accent">보이지 않는 것</span>을 봅니다
+        {%- endif -%}
+      </h1>
+      <p class="hero-lead">
+        {%- if L == 'en' -%}
+        The Intelligent Radiation Science Laboratory (IRSL) studies radiation imaging, physics and scattering, computational imaging, AI, radiation detection and intelligent radiation robotics for science, industry, energy and medicine.
+        {%- else -%}
+        지능형 방사선과학 연구실(IRSL)은 방사선 영상, 물리 및 산란과학, 계산 영상, 인공지능, 방사선 계측과 지능형 방사선 로보틱스를 연구하며 과학·산업·에너지·의료 분야의 차세대 융합 기술을 개발합니다.
+        {%- endif -%}
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ lp | append: '/research_list.html' | relative_url }}">{{ t.research_areas }} {% assign icon_name = "arrow" %}{% include icon.html %}</a>
+        <a class="btn btn-ghost" href="{{ lp | append: '/join.html' | relative_url }}">{{ t.join_cta_button }}</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>{% if L == 'en' %}Publications{% else %}논문{% endif %}</dt><dd>{{ pubs.size }}</dd></div>
+        <div><dt>{% if L == 'en' %}Members{% else %}구성원{% endif %}</dt><dd>{{ member_count | plus: 1 }}</dd></div>
+        <div><dt>{% if L == 'en' %}Alumni careers{% else %}졸업생 진출 기관{% endif %}</dt><dd>{{ alumni_count }}</dd></div>
+      </dl>
+    </div>
+    <div class="hero-media" data-slideshow>
+      {%- for s in site.data.home.slides %}
+      <figure class="hero-slide{% if forloop.first %} is-active{% endif %}">
+        <img src="{{ s.src | relative_url }}" alt="{{ s.caption[L] }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+        {%- if s.caption %}<figcaption>{{ s.caption[L] }}</figcaption>{% endif %}
+      </figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Research</p>
+        <h2>{{ t.core_areas }}</h2>
+      </div>
+      <a class="link-more" href="{{ lp | append: '/research_list.html' | relative_url }}">{{ t.more }} {% assign icon_name = "arrow" %}{% include icon.html %}</a>
+    </div>
+    <div class="area-grid">
+      {%- for a in site.data.research.areas %}
+      <article class="area-card">
+        <div class="area-icon">{% assign icon_name = a.icon %}{% include icon.html %}</div>
+        <h3>{{ a.title[L] }}</h3>
+        <ul>
+          {%- for p in a.points[L] %}<li>{{ p }}</li>{% endfor %}
+        </ul>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container two-col">
+    <div>
+      <div class="section-head">
+        <div><p class="eyebrow">News</p><h2>{{ t.latest_news }}</h2></div>
+        <a class="link-more" href="{{ lp | append: '/news.html' | relative_url }}">{{ t.all_news }} {% assign icon_name = "arrow" %}{% include icon.html %}</a>
+      </div>
+      <ul class="news-list">
+        {%- for n in site.data.news limit: 4 %}
+        <li class="news-item">
+          <span class="news-date">{{ n.date }}</span>
+          <span class="tag tag-{{ n.category }}">{{ t.cat[n.category] }}</span>
+          <p class="news-title">{% if n.link %}<a href="{{ n.link }}" target="_blank" rel="noopener">{{ n.title[L] }}</a>{% else %}{{ n.title[L] }}{% endif %}</p>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <div>
+      <div class="section-head">
+        <div><p class="eyebrow">Publications</p><h2>{{ t.recent_pubs }}</h2></div>
+        <a class="link-more" href="{{ lp | append: '/publications.html' | relative_url }}">{{ t.all_pubs }} {% assign icon_name = "arrow" %}{% include icon.html %}</a>
+      </div>
+      <ol class="pub-mini">
+        {%- for p in pubs limit: 4 %}
+        <li>
+          <p class="pub-title">{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+          <p class="pub-venue">{{ p.venue }}{% if p.status %} <span class="tag tag-status">{{ t[p.status] }}</span>{% endif %}</p>
+        </li>
+        {%- endfor %}
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>{{ t.join_cta_title }}</h2>
+        <p>{{ t.join_cta_text }}</p>
+      </div>
+      <a class="btn btn-primary" href="{{ lp | append: '/join.html' | relative_url }}">{{ t.join_cta_button }} {% assign icon_name = "arrow" %}{% include icon.html %}</a>
+    </div>
+  </div>
+</section>

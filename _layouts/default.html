@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+{%- include vars.html %}
+<html lang="{{ L }}">
+<head>
+{% include head.html %}
+</head>
+<body class="page-{{ page.ref | default: 'home' }}">
+<a class="skip-link" href="#main">{{ t.skip }}</a>
+{% include header.html %}
+<main id="main">
+{{ content }}
+</main>
+{% include footer.html %}
+</body>
+</html>

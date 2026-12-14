@@ -1,0 +1,57 @@
+# ==========================================================
+#  지도교수 (Professor)
+# ==========================================================
+
+name: { ko: "이승욱", en: "Seung Wook Lee" }
+title: { ko: "교수", en: "Professor" }
+degree: "Ph.D."
+photo: "/assets/images/people/seungwook-lee.jpg"
+email: "seunglee@pusan.ac.kr"
+office: { ko: "기계관 911호", en: "Room 911, Mechanical Engineering Building" }
+department: { ko: "부산대학교 기계공학부", en: "School of Mechanical Engineering, Pusan National University" }
+address:
+  ko: "(46241) 부산광역시 금정구 부산대학로63번길 2"
+  en: "2, Busandaehak-ro 63beon-gil, Geumjeong-gu, Busan 46241, Korea"
+scholar: "https://scholar.google.com/citations?user=Y9EFo9gAAAAJ&hl=ko"
+
+interests:
+  ko: ["X선 및 중성자 영상 융합", "딥러닝 기반 영상 재구성", "비파괴 검사 기술", "재료 과학"]
+  en: ["X-ray and neutron imaging fusion", "Deep learning-based image reconstruction", "Non-destructive testing", "Materials science"]
+
+experience:
+  - period: "2021.09 – present"
+    desc: "Professor, School of Mechanical Engineering, Pusan National University, Busan, Korea"
+  - period: "2024.05 – present"
+    desc: "Director, Office for Education Accreditation, Pusan National University, Busan, Korea"
+  - period: "2023.05 – 2023.06"
+    desc: "Visiting Scientist, Paul Scherrer Institute, Aargau, Switzerland"
+  - period: "2020.03 – 2022.02"
+    desc: "Associate Dean (Planning), College of Engineering, Pusan National University, Busan, Korea"
+  - period: "2017.03 – 2019.02"
+    desc: "Division Head, Nuclear System Division, School of Mechanical Engineering, Pusan National University, Busan, Korea"
+  - period: "2016.09 – 2021.08"
+    desc: "Associate Professor, School of Mechanical Engineering, Pusan National University, Busan, Korea"
+  - period: "2015.06–08 & 2018.01–02"
+    desc: "Visiting Scholar / Consultant, Department of Biomedical Engineering, Rensselaer Polytechnic Institute, Troy, NY, USA"
+  - period: "2012.09 – 2016.08"
+    desc: "Assistant Professor, School of Mechanical Engineering, Pusan National University, Busan, Korea"
+  - period: "2006.07 – 2008.07"
+    desc: "Guest Researcher, Ionizing Radiation Division, National Institute of Standards and Technology, Gaithersburg, MD, USA"
+  - period: "2004.06 – 2012.08"
+    desc: "Senior Researcher, Neutron Science Division, Korea Atomic Energy Research Institute, Daejeon, Korea"
+  - period: "2003.09 – 2004.06"
+    desc: "Postdoctoral Fellow, Neutron Science Division, Korea Atomic Energy Research Institute, Daejeon, Korea"
+  - period: "2002.01 – 2003.05"
+    desc: "Research Assistant, Department of Radiology, University of Iowa Hospitals and Clinics, Iowa City, IA, USA"
+  - period: "2000.07 – 2000.08"
+    desc: "Visiting Student, Max Planck Institute for Physics, Munich, Germany"
+
+education:
+  - period: "1998.03 – 2003.08"
+    desc: "Ph.D., Dept. of Nuclear and Quantum Engineering, KAIST, Daejeon, Korea"
+  - period: "1996.03 – 1998.02"
+    desc: "M.S., Dept. of Nuclear and Quantum Engineering, KAIST, Daejeon, Korea"
+  - period: "1992.03 – 1996.02"
+    desc: "B.S., Dept. of Nuclear and Quantum Engineering, KAIST, Daejeon, Korea"
+  - period: "1990.03 – 1992.02"
+    desc: "Gyeongnam Science High School, Gyeongnam, Korea"

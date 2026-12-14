@@ -1,0 +1,19 @@
+{%- include vars.html -%}
+<section class="section">
+  <div class="container">
+    {%- assign blocks = "undergrad,graduate" | split: "," -%}
+    {%- for b in blocks %}
+    <h2 class="group-title">{% if b == 'undergrad' %}{{ t.undergrad_courses }}{% else %}{{ t.grad_courses }}{% endif %}</h2>
+    <div class="course-grid">
+      {%- for c in site.data.courses[b] %}
+      <article class="course-card">
+        <h3>{{ c.title[L] }}</h3>
+        {%- if L == 'ko' %}<p class="course-en">{{ c.title.en }}</p>{% endif %}
+        <p>{{ c.desc[L] }}</p>
+        <p class="course-meta">{{ c.credits }} {{ t.credits }}</p>
+      </article>
+      {%- endfor %}
+    </div>
+    {%- endfor %}
+  </div>
+</section>
