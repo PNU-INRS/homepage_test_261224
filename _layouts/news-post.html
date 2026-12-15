@@ -4,7 +4,7 @@ layout: default
 {%- include vars.html -%}
 <header class="page-head">
   <div class="container narrow">
-    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | relative_url }}">{{ t.home }}</a><span aria-hidden="true">/</span><a href="{{ '/news.html' | relative_url }}">{% if L == 'en' %}News{% else %}연구실 소식{% endif %}</a></nav>
+    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | relative_url }}">{{ t.home }}</a><span aria-hidden="true">/</span><a href="{{ '/news.html' | relative_url }}">{% if L == 'en' %}Activities{% else %}연구실 활동{% endif %}</a></nav>
     <p class="post-meta"><span>{% if page.date_label %}{{ page.date_label }}{% else %}{{ page.date | date: "%Y.%m.%d" }}{% endif %}</span><span class="news-cat">{{ t.cat[page.category] }}</span></p>
     <h1 class="post-title">{{ page.title[L] }}</h1>
   </div>
@@ -34,7 +34,7 @@ layout: default
       </div>
       {%- endif %}
       {%- if page.link %}<p class="post-link"><a href="{{ page.link }}" target="_blank" rel="noopener">{% if L == 'en' %}Read more{% else %}관련 링크{% endif %} →</a></p>{% endif %}
-      <p class="post-back"><a href="{{ '/news.html' | relative_url }}">← {% if L == 'en' %}All news{% else %}연구실 소식 목록{% endif %}</a></p>
+      <p class="post-back"><a href="{{ '/news.html' | relative_url }}">← {% if L == 'en' %}All activities{% else %}연구실 활동 목록{% endif %}</a></p>
     </div>
   </section>
 </div>

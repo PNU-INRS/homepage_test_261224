@@ -1,51 +1,31 @@
 {%- include vars.html -%}
 {%- assign pubs = site.data.publications -%}
-{%- assign years = pubs | map: "year" | uniq -%}
 <section class="section">
   <div class="container pub-layout">
     <aside class="pub-side">
-      <div class="pub-summary">
-        <strong>{{ pubs.size }}</strong> {{ t.pubs_total }}
-        <span>{{ years.last }}–{{ years.first }}</span>
-      </div>
+      <a class="btn btn-outline btn-block" href="{{ site.data.professor.scholar }}" target="_blank" rel="noopener">{{ t.scholar_more }}</a>
       <label class="search-box">
         {% assign icon_name = "search" %}{% include icon.html %}
         <span class="sr-only">{{ t.filter_placeholder }}</span>
         <input type="search" id="pub-search" placeholder="{{ t.filter_placeholder }}" autocomplete="off">
       </label>
-      <nav class="year-nav" aria-label="Years">
-        {%- for y in years %}<a href="#y{{ y }}">{{ y }}</a>{% endfor %}
-      </nav>
-      <a class="btn btn-outline btn-block" href="{{ site.data.professor.scholar }}" target="_blank" rel="noopener">{{ t.scholar_more }}</a>
     </aside>
 
     <div class="pub-main">
       <p class="pub-empty" id="pub-empty" hidden>{{ t.no_result }}</p>
-      {%- assign current_year = "" -%}
-      {%- for p in pubs -%}
+      <section data-year>
+        <ol class="pub-list pub-list-flat">
+        {%- for p in pubs %}
         {%- assign y = p.year | append: "" -%}
-        {%- if y != current_year -%}
-          {%- unless forloop.first %}</ol></section>{% endunless %}
-      <section class="pub-year" id="y{{ y }}" data-year>
-        <h2 class="pub-year-title">{{ y }}</h2>
-        <ol class="pub-list">
-          {%- assign current_year = y -%}
-        {%- endif -%}
-        {%- assign no = pubs.size | minus: forloop.index0 -%}
         {%- assign authors = p.authors | replace: "Seung Wook Lee", "<b>Seung Wook Lee</b>" | replace: "Seung Wook LEE", "<b>Seung Wook LEE</b>" | replace: "SeungWook Lee", "<b>SeungWook Lee</b>" | replace: "Seungwook Lee", "<b>Seungwook Lee</b>" | replace: "Lee SW", "<b>Lee SW</b>" | replace: "S.W. Lee", "<b>S.W. Lee</b>" | replace: "SW Lee", "<b>SW Lee</b>" %}
-          <li class="pub-item" data-search="{{ p.title | append: ' ' | append: p.authors | append: ' ' | append: p.venue | downcase | escape }}">
-            <span class="pub-no">{{ no }}</span>
-            <div>
-              <p class="pub-title">{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
-              <p class="pub-authors">{{ authors }}</p>
-              <p class="pub-venue">{{ p.venue }}{% if p.status %} <span class="tag tag-status">{{ t[p.status] }}</span>{% endif %}</p>
-            </div>
+          <li class="pub-item" data-search="{{ p.title | append: ' ' | append: p.authors | append: ' ' | append: p.venue | append: ' ' | append: y | downcase | escape }}">
+            <p class="pub-title">{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+            <p class="pub-authors">{{ authors }}</p>
+            <p class="pub-venue">{{ p.venue }}{% unless p.venue contains y %} <span class="pub-year-small">({{ y }})</span>{% endunless %}{% if p.status %} <span class="tag tag-status">{{ t[p.status] }}</span>{% endif %}</p>
           </li>
-        {%- if forloop.last %}
+        {%- endfor %}
         </ol>
       </section>
-        {%- endif -%}
-      {%- endfor %}
     </div>
   </div>
 </section>

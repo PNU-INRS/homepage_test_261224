@@ -20,9 +20,9 @@
 
 - { title: { ko: "논문", en: "Publications" }, url: "/publications.html" }
 
-- title: { ko: "소식", en: "News" }
+- title: { ko: "활동", en: "Activities" }
   children:
-    - { title: { ko: "연구실 소식", en: "News" }, url: "/news.html" }
+    - { title: { ko: "연구실 활동", en: "Activities" }, url: "/news.html" }
     - { title: { ko: "연구실 라이프", en: "Lab Life" }, url: "/research_life.html" }
 
 - { title: { ko: "수업", en: "Courses" }, url: "/courses.html" }

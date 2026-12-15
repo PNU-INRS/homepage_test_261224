@@ -479,3 +479,20 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+/* 논문: 연도 구분 없는 목록 */
+.pub-list-flat .pub-item { display: block; }
+.pub-list-flat .pub-item:first-child { padding-top: 0; }
+.pub-year-small { font-style: normal; }
+
+/* 메인 '둘러보기' 카드 */
+.explore-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+.explore-card { display: block; padding: 22px 20px 24px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); text-decoration: none; color: var(--text); transition: background .15s; }
+.explore-card:last-child { border-right: 0; }
+.explore-card:hover { background: var(--surface); }
+.explore-card h3 { font-size: 1.02rem; display: flex; justify-content: space-between; gap: 8px; }
+.explore-card h3 span { color: var(--purple); transition: transform .15s; }
+.explore-card:hover h3 span { transform: translateX(3px); }
+.explore-card p { font-size: .88rem; color: var(--muted); margin-top: 8px; line-height: 1.6; }
+@media (max-width: 900px) { .explore-grid { grid-template-columns: 1fr 1fr; } .explore-card:nth-child(2n) { border-right: 0; } }
+@media (max-width: 560px) { .explore-grid { grid-template-columns: 1fr; } .explore-card { border-right: 0; } }

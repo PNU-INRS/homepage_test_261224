@@ -1,10 +1,25 @@
 # 메인 화면 오른쪽 사진 슬라이드 (위에서부터 순서대로, 5초마다 전환)
 slides:
   - src: "/assets/images/news/2026-07-22-kaeri/hanaro-group.jpg"
-    caption: { ko: "HANARO 방문, 2026", en: "Visit to HANARO, 2026" }
+    caption: { ko: "HANARO 방문", en: "Visit to HANARO" }
   - src: "/assets/images/life/2026-10-itmnr10/group-2.jpg"
-    caption: { ko: "ITMNR-10 국제학회, 2026", en: "ITMNR-10, 2026" }
+    caption: { ko: "ITMNR-10 국제학회", en: "ITMNR-10 conference" }
   - src: "/assets/images/equipment/talint-3109.jpg"
     caption: { ko: "X선 회절 간섭계 (talint edu)", en: "X-ray grating interferometer (talint edu)" }
   - src: "/assets/images/life/2026-03-seminar/group-1.jpg"
-    caption: { ko: "김영주 박사 초청 세미나, 2026", en: "Invited seminar, 2026" }
+    caption: { ko: "김영주 박사 초청 세미나", en: "Invited seminar" }
+
+# 메인 화면 '둘러보기' 카드 (날짜와 상관없는 고정 안내)
+explore:
+  - url: "/professor_intro.html"
+    title: { ko: "지도교수", en: "Professor" }
+    text: { ko: "이승욱 교수의 학력, 경력, 연구 이력", en: "Education, career and research of Prof. Seung Wook Lee" }
+  - url: "/projects.html"
+    title: { ko: "연구 과제", en: "Projects" }
+    text: { ko: "연구실이 수행하고 있는 국가 연구 과제", en: "National research projects carried out by the lab" }
+  - url: "/equipment.html"
+    title: { ko: "연구 장비", en: "Equipment" }
+    text: { ko: "X선 간섭계와 딥러닝용 GPU 워크스테이션", en: "X-ray interferometer and GPU workstations for deep learning" }
+  - url: "/research_life.html"
+    title: { ko: "연구실 라이프", en: "Lab Life" }
+    text: { ko: "학회, 세미나, 함께한 시간들의 사진", en: "Photos from conferences, seminars and time together" }

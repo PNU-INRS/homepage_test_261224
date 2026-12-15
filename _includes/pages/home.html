@@ -16,12 +16,12 @@
       </p>
       <ul class="hero-links">
         <li><a href="{{ lp | append: '/research_list.html' | relative_url }}">{{ t.research_areas }}</a></li>
-        <li><a href="{{ lp | append: '/publications.html' | relative_url }}">{% if L == 'en' %}Publications{% else %}논문{% endif %} ({{ pubs.size }})</a></li>
+        <li><a href="{{ lp | append: '/publications.html' | relative_url }}">{% if L == 'en' %}Publications{% else %}논문{% endif %}</a></li>
         <li><a href="{{ lp | append: '/members.html' | relative_url }}">{% if L == 'en' %}Members{% else %}구성원{% endif %}</a></li>
         {%- if site.recruiting %}
         <li><a href="{{ lp | append: '/join.html' | relative_url }}">{% if L == 'en' %}Join us{% else %}학생 모집{% endif %}</a></li>
         {%- else %}
-        <li><a href="{{ lp | append: '/news.html' | relative_url }}">{% if L == 'en' %}News{% else %}연구실 소식{% endif %}</a></li>
+        <li><a href="{{ lp | append: '/news.html' | relative_url }}">{% if L == 'en' %}Activities{% else %}연구실 활동{% endif %}</a></li>
         {%- endif %}
       </ul>
     </div>
@@ -57,36 +57,17 @@
 </section>
 
 <section class="section section-alt">
-  <div class="container two-col">
-    <div>
-      <div class="section-head">
-        <h2>{{ t.latest_news }}</h2>
-        <a class="link-more" href="{{ lp | append: '/news.html' | relative_url }}">{{ t.all_news }} →</a>
-      </div>
-      {%- assign news_items = site.news | sort: "date" | reverse %}
-      <ul class="news-list">
-        {%- for n in news_items limit: 4 %}
-        <li class="news-item">
-          <span class="news-date">{% if n.date_label %}{{ n.date_label }}{% else %}{{ n.date | date: "%Y.%m.%d" }}{% endif %}</span>
-          <span class="news-cat">{{ t.cat[n.category] }}</span>
-          <p class="news-title">{% include news-item-link.html %}</p>
-        </li>
-        {%- endfor %}
-      </ul>
+  <div class="container">
+    <div class="section-head">
+      <h2>{% if L == 'en' %}Explore IRSL{% else %}둘러보기{% endif %}</h2>
     </div>
-    <div>
-      <div class="section-head">
-        <h2>{{ t.recent_pubs }}</h2>
-        <a class="link-more" href="{{ lp | append: '/publications.html' | relative_url }}">{{ t.all_pubs }} →</a>
-      </div>
-      <ol class="pub-mini">
-        {%- for p in pubs limit: 4 %}
-        <li>
-          <p class="pub-title">{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
-          <p class="pub-venue">{{ p.venue }}{% if p.status %} <span class="tag tag-status">{{ t[p.status] }}</span>{% endif %}</p>
-        </li>
-        {%- endfor %}
-      </ol>
+    <div class="explore-grid">
+      {%- for c in site.data.home.explore %}
+      <a class="explore-card" href="{{ lp | append: c.url | relative_url }}">
+        <h3>{{ c.title[L] }} <span aria-hidden="true">→</span></h3>
+        <p>{{ c.text[L] }}</p>
+      </a>
+      {%- endfor %}
     </div>
   </div>
 </section>
